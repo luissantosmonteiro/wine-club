@@ -1,0 +1,215 @@
+[
+ {
+  "wines": [
+   "vicentino-pinot-noir-2019",
+   "mouchao-2017"
+  ],
+  "en": {
+   "title": "Taste with a method",
+   "wine": "Use the same order for every wine: look, nose, palate, conclusion. Record two tastings in the app.",
+   "code": "Kata 01: read the solved example in the languages you know and explain each line out loud.",
+   "app": "Run the app on your computer and change a colour in src/style.css."
+  },
+  "pt": {
+   "title": "Provar com método",
+   "wine": "Usa a mesma ordem em todos os vinhos: aspeto, nariz, boca, conclusão. Regista duas provas na app.",
+   "code": "Kata 01: lê o exemplo resolvido nas linguagens que conheces e explica cada linha em voz alta.",
+   "app": "Corre a app no teu computador e muda uma cor em src/style.css."
+  }
+ },
+ {
+  "wines": [
+   "arinto-de-pedra-e-cal-2023",
+   "arinto-dos-acores-antonio-macanita-2024"
+  ],
+  "en": {
+   "title": "Acidity and light whites",
+   "wine": "Compare Arinto from Bucelas with Arinto dos Açores. They are different grapes with a similar name.",
+   "code": "Kata 02 in Python: attendance per member.",
+   "app": "Read src/domain/stats.ts and write a new test."
+  },
+  "pt": {
+   "title": "Acidez e brancos leves",
+   "wine": "Compara Arinto de Bucelas com Arinto dos Açores. São castas diferentes com nome parecido.",
+   "code": "Kata 02 em Python: presenças por membro.",
+   "app": "Lê src/domain/stats.ts e escreve um teste novo."
+  }
+ },
+ {
+  "wines": [
+   "mouchao-2017",
+   "vinha-da-palhota"
+  ],
+  "en": {
+   "title": "Tannin and full-bodied reds",
+   "wine": "Alicante Bouschet in Alentejo. Look for the dark colour and the tannin.",
+   "code": "Kata 02 in SQL. Compare it with your Python version.",
+   "app": "Add a region filter to the wines page."
+  },
+  "pt": {
+   "title": "Tanino e tintos encorpados",
+   "wine": "Alicante Bouschet no Alentejo. Procura a cor escura e o tanino.",
+   "code": "Kata 02 em SQL. Compara com a tua versão em Python.",
+   "app": "Acrescenta um filtro por região à página de vinhos."
+  }
+ },
+ {
+  "wines": [
+   "mestre-lucas-reserva-aragonez-2023",
+   "quinta-do-pessegueiro-tinta-roriz-2021",
+   "aalto-2022"
+  ],
+  "en": {
+   "title": "One grape, three names",
+   "wine": "Aragonez, Tinta Roriz and Tempranillo: the same grape in three regions. It was poured in March 2026.",
+   "code": "Kata 03 in SQL: grapes per year, with a window function.",
+   "app": "Write the test first: a search for Tempranillo should find Aragonez."
+  },
+  "pt": {
+   "title": "Uma casta, três nomes",
+   "wine": "Aragonez, Tinta Roriz e Tempranillo: a mesma casta em três regiões. Provámo-la em março de 2026.",
+   "code": "Kata 03 em SQL: castas por ano, com uma window function.",
+   "app": "Escreve o teste primeiro: a pesquisa por Tempranillo deve encontrar Aragonez."
+  }
+ },
+ {
+  "wines": [
+   "quinta-nova-reserva-terroir-blend-2020",
+   "murcas-reserva-2021"
+  ],
+  "en": {
+   "title": "Douro",
+   "wine": "Touriga Nacional, Touriga Franca and Tinta Roriz together. Taste a blend and try to say what each one brings.",
+   "code": "Kata 03 in TypeScript, without looking at the SQL.",
+   "app": "On the grape page, show which other grapes it is blended with."
+  },
+  "pt": {
+   "title": "Douro",
+   "wine": "Touriga Nacional, Touriga Franca e Tinta Roriz juntas. Prova um lote e tenta dizer o que cada uma traz.",
+   "code": "Kata 03 em TypeScript, sem olhar para o SQL.",
+   "app": "Mostra na página da casta com que outras castas aparece."
+  }
+ },
+ {
+  "wines": [
+   "marques-de-marialva-baga-reserva-2019",
+   "baga-baby-grande-reserva-2021"
+  ],
+  "en": {
+   "title": "Bairrada and Baga",
+   "wine": "Young Baga against older Baga. Look for acidity and tannin.",
+   "code": "Kata 04 in Python: pairs of grapes.",
+   "app": "Half way: take the quiz again and see what stayed."
+  },
+  "pt": {
+   "title": "Bairrada e Baga",
+   "wine": "Baga nova contra Baga com idade. Procura acidez e tanino.",
+   "code": "Kata 04 em Python: pares de castas.",
+   "app": "Meio do percurso: repete o questionário e vê o que ficou."
+  }
+ },
+ {
+  "wines": [
+   "bollinger-special-cuvee",
+   "gusbourne-brut-reserve-2022"
+  ],
+  "en": {
+   "title": "Sparkling",
+   "wine": "Traditional method in Portugal, France and England. Compare bubbles, acidity and bready notes.",
+   "code": "Kata 04 in SQL: a self join.",
+   "app": "Draw a new chart on the stats page."
+  },
+  "pt": {
+   "title": "Espumante",
+   "wine": "Método clássico em Portugal, França e Inglaterra. Compara bolha, acidez e notas de pão.",
+   "code": "Kata 04 em SQL: um self join.",
+   "app": "Desenha um gráfico novo na página de números."
+  }
+ },
+ {
+  "wines": [
+   "esporao-vinho-de-talha-2022",
+   "aparte-ambar-orange"
+  ],
+  "en": {
+   "title": "Clay, amphora and skin contact",
+   "wine": "What changes when a white ferments with its skins, or in clay.",
+   "code": "Kata 05 in SQL: attendance streaks (gaps and islands).",
+   "app": "Store the date of the last backup and warn when it is old."
+  },
+  "pt": {
+   "title": "Talha, ânfora e curtimenta",
+   "wine": "O que muda quando o branco fermenta com as películas ou em barro.",
+   "code": "Kata 05 em SQL: séries de presenças seguidas (gaps and islands).",
+   "app": "Guarda a data da última cópia de segurança e avisa quando for antiga."
+  }
+ },
+ {
+  "wines": [
+   "frei-gigante-terroir-vulcanico",
+   "macanita-crosta-calcaria-white"
+  ],
+  "en": {
+   "title": "Islands and the Atlantic",
+   "wine": "Pico and Porto Santo: volcanic soil, limestone soil and salt.",
+   "code": "Kata 06 in TypeScript, then in a compiled language such as Swift, C# or Go.",
+   "app": "Change how src/domain/similar.ts weighs its traits and discuss whether it got better."
+  },
+  "pt": {
+   "title": "Ilhas e Atlântico",
+   "wine": "Pico e Porto Santo: solo vulcânico, solo calcário e sal.",
+   "code": "Kata 06 em TypeScript e depois numa linguagem compilada, como Swift, C# ou Go.",
+   "app": "Muda os pesos em src/domain/similar.ts e discute se ficou melhor."
+  }
+ },
+ {
+  "wines": [
+   "quinta-dos-pesos-carcavelos-red-1995"
+  ],
+  "en": {
+   "title": "Fortified wines and rarities",
+   "wine": "Carcavelos, Port and Madeira: when the spirit goes in, and what that does to the sugar.",
+   "code": "Kata 07 in the language you know least: Leitner boxes.",
+   "app": "Read src/domain/leitner.ts and compare it with your version."
+  },
+  "pt": {
+   "title": "Fortificados e raridades",
+   "wine": "Carcavelos, Porto e Madeira: quando se junta a aguardente e o que isso faz ao açúcar.",
+   "code": "Kata 07 na linguagem que menos dominas: caixas de Leitner.",
+   "app": "Lê src/domain/leitner.ts e compara com a tua versão."
+  }
+ },
+ {
+  "wines": [
+   "arinto-de-pedra-e-cal-2023",
+   "mouchao-2017"
+  ],
+  "en": {
+   "title": "Wine and food",
+   "wine": "Try four wine styles with six basic tastes and score each pair from 1 to 5.",
+   "code": "Invent kata 08 from the scores of that night and write the expected answer.",
+   "app": "Add a form for those scores to the app."
+  },
+  "pt": {
+   "title": "Vinho e comida",
+   "wine": "Prova quatro estilos de vinho com seis sabores base e dá nota de 1 a 5 a cada par.",
+   "code": "Inventa a kata 08 com as notas dessa noite e escreve a resposta esperada.",
+   "app": "Acrescenta à app um formulário para essas notas."
+  }
+ },
+ {
+  "wines": [],
+  "en": {
+   "title": "Final blind tasting",
+   "wine": "Host a blind tasting for the club. Write down guesses before the reveal.",
+   "code": "Rewrite a kata from the first weeks from memory, in another language.",
+   "app": "Replace Leitner with ts-fsrs without breaking the tests that matter."
+  },
+  "pt": {
+   "title": "Prova cega final",
+   "wine": "Organiza uma prova cega para o clube. Regista palpites antes de destapar.",
+   "code": "Reescreve de memória uma kata das primeiras semanas noutra linguagem.",
+   "app": "Troca o Leitner por ts-fsrs, sem partir os testes que interessam."
+  }
+ }
+]

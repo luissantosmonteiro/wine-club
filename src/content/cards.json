@@ -1,0 +1,561 @@
+[
+ {
+  "id": "syn-aragonez",
+  "topic": "names",
+  "source": "https://www.ivv.gov.pt/wp-content/uploads/2026/01/Anuario_IVV_2024.pdf",
+  "en": {
+   "q": "Which two other names does Aragonez have?",
+   "a": "Tinta Roriz and Tempranillo."
+  },
+  "pt": {
+   "q": "Que outros dois nomes tem a casta Aragonez?",
+   "a": "Tinta Roriz e Tempranillo."
+  }
+ },
+ {
+  "id": "syn-trincadeira",
+  "topic": "names",
+  "source": "https://www.ivv.gov.pt/wp-content/uploads/2026/01/Anuario_IVV_2024.pdf",
+  "en": {
+   "q": "Which grape is Tinta Amarela?",
+   "a": "Trincadeira."
+  },
+  "pt": {
+   "q": "Que casta é a Tinta Amarela?",
+   "a": "Trincadeira."
+  }
+ },
+ {
+  "id": "syn-fernao-pires",
+  "topic": "names",
+  "source": "https://www.ivv.gov.pt/wp-content/uploads/2026/01/Anuario_IVV_2024.pdf",
+  "en": {
+   "q": "What is Fernão Pires called in Bairrada?",
+   "a": "Maria Gomes."
+  },
+  "pt": {
+   "q": "Como se chama a Fernão Pires na Bairrada?",
+   "a": "Maria Gomes."
+  }
+ },
+ {
+  "id": "syn-arinto",
+  "topic": "names",
+  "source": "https://www.ivv.gov.pt/wp-content/uploads/2026/01/Anuario_IVV_2024.pdf",
+  "en": {
+   "q": "Pedernã is another name for which grape?",
+   "a": "Arinto."
+  },
+  "pt": {
+   "q": "Pedernã é sinónimo de que casta?",
+   "a": "Arinto."
+  }
+ },
+ {
+  "id": "syn-siria",
+  "topic": "names",
+  "source": "https://www.ivv.gov.pt/wp-content/uploads/2026/01/Anuario_IVV_2024.pdf",
+  "en": {
+   "q": "Roupeiro and Códega are names of which grape?",
+   "a": "Síria."
+  },
+  "pt": {
+   "q": "Roupeiro e Códega são nomes de que casta?",
+   "a": "Síria."
+  }
+ },
+ {
+  "id": "syn-vinhao",
+  "topic": "names",
+  "source": "https://www.ivv.gov.pt/wp-content/uploads/2026/01/Anuario_IVV_2024.pdf",
+  "en": {
+   "q": "Sousão is another name for which grape?",
+   "a": "Vinhão."
+  },
+  "pt": {
+   "q": "Sousão é sinónimo de que casta?",
+   "a": "Vinhão."
+  }
+ },
+ {
+  "id": "syn-jaen",
+  "topic": "names",
+  "source": "https://www.ivv.gov.pt/wp-content/uploads/2026/01/Anuario_IVV_2024.pdf",
+  "en": {
+   "q": "Which Spanish grape is Jaen?",
+   "a": "Mencía."
+  },
+  "pt": {
+   "q": "A que casta espanhola corresponde a Jaen?",
+   "a": "Mencía."
+  }
+ },
+ {
+  "id": "arinto-azores",
+  "topic": "names",
+  "source": "https://www.ivv.gov.pt/wp-content/uploads/2026/01/Anuario_IVV_2024.pdf",
+  "en": {
+   "q": "Are Arinto and Arinto dos Açores the same grape?",
+   "a": "No. They are separate entries in the official list."
+  },
+  "pt": {
+   "q": "Arinto e Arinto dos Açores são a mesma casta?",
+   "a": "Não. São entradas separadas na lista oficial."
+  }
+ },
+ {
+  "id": "gouveio",
+  "topic": "names",
+  "source": "https://www.winesofportugal.com/en/portuguese-wines/grape-varieties-wine/gouveio/",
+  "en": {
+   "q": "Is the old Verdelho of the Douro the same grape as Madeira's Verdelho?",
+   "a": "No. In the Douro it was Gouveio, which is unrelated to Madeira's Verdelho."
+  },
+  "pt": {
+   "q": "O antigo Verdelho do Douro é a mesma casta que o Verdelho da Madeira?",
+   "a": "Não. No Douro era Gouveio, sem relação com o Verdelho da Madeira."
+  }
+ },
+ {
+  "id": "dop-igp",
+  "topic": "label",
+  "source": "https://www.winesofportugal.com/en/portuguese-wines/certified-wines/",
+  "en": {
+   "q": "What is the difference between DOP and IGP?",
+   "a": "DOP (or DOC) ties a wine to a place under stricter rules. IGP, or Vinho Regional, needs at least 85% of its grapes from the region."
+  },
+  "pt": {
+   "q": "Qual é a diferença entre DOP e IGP?",
+   "a": "A DOP (ou DOC) liga o vinho a um lugar com regras mais apertadas. A IGP, ou Vinho Regional, pede pelo menos 85% de uvas da região."
+  }
+ },
+ {
+  "id": "douro-1756",
+  "topic": "regions",
+  "source": "https://www.ivv.gov.pt/regioes-vitivinicolas/mapa-das-regioes/douro/",
+  "en": {
+   "q": "In which year was the Douro region demarcated?",
+   "a": "1756."
+  },
+  "pt": {
+   "q": "Em que ano foi demarcada a região do Douro?",
+   "a": "1756."
+  }
+ },
+ {
+  "id": "douro-subregions",
+  "topic": "regions",
+  "source": "https://www.ivv.gov.pt/regioes-vitivinicolas/mapa-das-regioes/douro/",
+  "en": {
+   "q": "What are the three sub-regions of the Douro?",
+   "a": "Baixo Corgo, Cima Corgo and Douro Superior."
+  },
+  "pt": {
+   "q": "Quais são as três sub-regiões do Douro?",
+   "a": "Baixo Corgo, Cima Corgo e Douro Superior."
+  }
+ },
+ {
+  "id": "douro-soil",
+  "topic": "regions",
+  "source": "https://www.ivv.gov.pt/regioes-vitivinicolas/mapa-das-regioes/douro/",
+  "en": {
+   "q": "Which soil dominates the slopes of the Douro?",
+   "a": "Schist."
+  },
+  "pt": {
+   "q": "Que solo domina as encostas do Douro?",
+   "a": "Xisto."
+  }
+ },
+ {
+  "id": "douro-grape",
+  "topic": "regions",
+  "source": "https://www.ivv.gov.pt/wp-content/uploads/2026/01/Anuario_IVV_2024.pdf",
+  "en": {
+   "q": "Which is the most planted grape in the Douro?",
+   "a": "Touriga Franca, 29% of the area in 2024."
+  },
+  "pt": {
+   "q": "Qual é a casta mais plantada no Douro?",
+   "a": "Touriga Franca, 29% da área em 2024."
+  }
+ },
+ {
+  "id": "dao-soil",
+  "topic": "regions",
+  "source": "https://www.ivv.gov.pt/regioes-vitivinicolas/mapa-das-regioes/dao/",
+  "en": {
+   "q": "Which soil and terrain define the Dão?",
+   "a": "Poor granite, mostly between 400 and 500 metres, ringed by mountains."
+  },
+  "pt": {
+   "q": "Que solo e que relevo marcam o Dão?",
+   "a": "Granito pobre, quase tudo entre 400 e 500 metros, com montanhas à volta."
+  }
+ },
+ {
+  "id": "dao-grapes",
+  "topic": "regions",
+  "source": "https://www.ivv.gov.pt/wp-content/uploads/2026/01/Anuario_IVV_2024.pdf",
+  "en": {
+   "q": "Which are the two most planted grapes in the Dão?",
+   "a": "Jaen (20%) and Touriga Nacional (19%), in 2024."
+  },
+  "pt": {
+   "q": "Quais são as duas castas mais plantadas no Dão?",
+   "a": "Jaen (20%) e Touriga Nacional (19%), em 2024."
+  }
+ },
+ {
+  "id": "bairrada-soil",
+  "topic": "regions",
+  "source": "https://www.ivv.gov.pt/regioes-vitivinicolas/mapa-das-regioes/bairrada/",
+  "en": {
+   "q": "Which soil and climate does Bairrada have?",
+   "a": "Clay and clay-limestone, with strong Atlantic influence and rain."
+  },
+  "pt": {
+   "q": "Que solo e que clima tem a Bairrada?",
+   "a": "Argila e argilo-calcário, com influência atlântica forte e chuva."
+  }
+ },
+ {
+  "id": "bairrada-grape",
+  "topic": "regions",
+  "source": "https://www.ivv.gov.pt/wp-content/uploads/2026/01/Anuario_IVV_2024.pdf",
+  "en": {
+   "q": "Which grape covers almost half of Bairrada's vineyards?",
+   "a": "Baga, 46% in 2024."
+  },
+  "pt": {
+   "q": "Que casta ocupa quase metade da vinha da Bairrada?",
+   "a": "Baga, 46% em 2024."
+  }
+ },
+ {
+  "id": "bucelas",
+  "topic": "regions",
+  "source": "https://www.ivv.gov.pt/regioes-vitivinicolas/mapa-das-regioes/lisboa/",
+  "en": {
+   "q": "Bucelas is known for whites from which grape?",
+   "a": "Arinto."
+  },
+  "pt": {
+   "q": "Bucelas é conhecida por brancos de que casta?",
+   "a": "Arinto."
+  }
+ },
+ {
+  "id": "colares",
+  "topic": "regions",
+  "source": "https://www.ivv.gov.pt/regioes-vitivinicolas/mapa-das-regioes/lisboa/",
+  "en": {
+   "q": "What is special about the vines of Colares?",
+   "a": "They grow in sand, ungrafted."
+  },
+  "pt": {
+   "q": "O que têm de especial as vinhas de Colares?",
+   "a": "São plantadas em areia, sem porta-enxerto."
+  }
+ },
+ {
+  "id": "ramisco",
+  "topic": "regions",
+  "source": "https://www.winesofportugal.com/en/portuguese-wines/grape-varieties-wine/ramisco/",
+  "en": {
+   "q": "Which is the red grape of Colares?",
+   "a": "Ramisco."
+  },
+  "pt": {
+   "q": "Qual é a casta tinta de Colares?",
+   "a": "Ramisco."
+  }
+ },
+ {
+  "id": "setubal",
+  "topic": "regions",
+  "source": "https://www.ivv.gov.pt/regioes-vitivinicolas/mapa-das-regioes/peninsula-de-setubal/",
+  "en": {
+   "q": "What kind of wine is DOP Setúbal?",
+   "a": "Only fortified wine. DOP Palmela is for the others."
+  },
+  "pt": {
+   "q": "Que tipo de vinho é a DOP Setúbal?",
+   "a": "Só vinho fortificado. A DOP Palmela é para os outros."
+  }
+ },
+ {
+  "id": "tejo",
+  "topic": "regions",
+  "source": "https://www.ivv.gov.pt/regioes-vitivinicolas/mapa-das-regioes/tejo/",
+  "en": {
+   "q": "What are the three terroirs of the Tejo?",
+   "a": "Campo (fertile alluvium), Bairro (clay-limestone) and Charneca (poor sand)."
+  },
+  "pt": {
+   "q": "Quais são os três terroirs do Tejo?",
+   "a": "Campo (aluvião fértil), Bairro (argilo-calcário) e Charneca (areia pobre)."
+  }
+ },
+ {
+  "id": "alentejo-subregions",
+  "topic": "regions",
+  "source": "https://www.ivv.gov.pt/regioes-vitivinicolas/mapa-das-regioes/alentejo/",
+  "en": {
+   "q": "How many sub-regions does DOP Alentejo have? Name four.",
+   "a": "Eight: Portalegre, Borba, Redondo, Reguengos, Évora, Vidigueira, Moura and Granja-Amareleja."
+  },
+  "pt": {
+   "q": "Quantas sub-regiões tem a DOP Alentejo? Diz quatro.",
+   "a": "Oito: Portalegre, Borba, Redondo, Reguengos, Évora, Vidigueira, Moura e Granja-Amareleja."
+  }
+ },
+ {
+  "id": "alentejo-grape",
+  "topic": "regions",
+  "source": "https://www.ivv.gov.pt/wp-content/uploads/2026/01/Anuario_IVV_2024.pdf",
+  "en": {
+   "q": "Which is the most planted grape in Alentejo?",
+   "a": "Alicante Bouschet, 18% in 2024. Aragonez comes right after, with 17%."
+  },
+  "pt": {
+   "q": "Qual é a casta mais plantada no Alentejo?",
+   "a": "Alicante Bouschet, 18% em 2024. Aragonez logo a seguir, com 17%."
+  }
+ },
+ {
+  "id": "tavora-varosa",
+  "topic": "regions",
+  "source": "https://www.ivv.gov.pt/regioes-vitivinicolas/mapa-das-regioes/tavora-varosa/",
+  "en": {
+   "q": "Which was the first Portuguese region demarcated for sparkling wine?",
+   "a": "Távora-Varosa, in 1989."
+  },
+  "pt": {
+   "q": "Que região foi a primeira demarcada em Portugal para espumante?",
+   "a": "Távora-Varosa, em 1989."
+  }
+ },
+ {
+  "id": "pico",
+  "topic": "regions",
+  "source": "https://www.ivv.gov.pt/regioes-vitivinicolas/mapa-das-regioes/acores/",
+  "en": {
+   "q": "What are the currais of Pico?",
+   "a": "Stone walls that shelter the vines from the wind."
+  },
+  "pt": {
+   "q": "O que são os currais do Pico?",
+   "a": "Muros de pedra que protegem as vinhas do vento."
+  }
+ },
+ {
+  "id": "azores-grapes",
+  "topic": "regions",
+  "source": "https://www.ivv.gov.pt/regioes-vitivinicolas/mapa-das-regioes/acores/",
+  "en": {
+   "q": "Which are the three main white grapes of the Azores?",
+   "a": "Arinto dos Açores, Verdelho and Terrantez do Pico."
+  },
+  "pt": {
+   "q": "Quais são as três castas brancas principais dos Açores?",
+   "a": "Arinto dos Açores, Verdelho e Terrantez do Pico."
+  }
+ },
+ {
+  "id": "vinho-verde-grape",
+  "topic": "regions",
+  "source": "https://www.ivv.gov.pt/wp-content/uploads/2026/01/Anuario_IVV_2024.pdf",
+  "en": {
+   "q": "Which is the most planted grape in the Vinho Verde region?",
+   "a": "Loureiro, 24% in 2024. Alvarinho has 13%."
+  },
+  "pt": {
+   "q": "Qual é a casta mais plantada na região dos Vinhos Verdes?",
+   "a": "Loureiro, 24% em 2024. O Alvarinho tem 13%."
+  }
+ },
+ {
+  "id": "port-sweet",
+  "topic": "fortified",
+  "source": "https://www.ivdp.pt/en/wines/port-wines/introduction/",
+  "en": {
+   "q": "Why is Port sweet?",
+   "a": "Grape spirit stops the fermentation before all the sugar turns into alcohol."
+  },
+  "pt": {
+   "q": "Porque é que o vinho do Porto fica doce?",
+   "a": "A fermentação é parada com aguardente vínica antes de todo o açúcar virar álcool."
+  }
+ },
+ {
+  "id": "port-families",
+  "topic": "fortified",
+  "source": "https://www.ivdp.pt/en/wines/port-wines/introduction/",
+  "en": {
+   "q": "What are the two great families of red Port?",
+   "a": "Ruby and Tawny."
+  },
+  "pt": {
+   "q": "Quais são as duas grandes famílias de Porto tinto?",
+   "a": "Ruby e Tawny."
+  }
+ },
+ {
+  "id": "vintage-lbv",
+  "topic": "fortified",
+  "source": "https://www.ivdp.pt/en/wines/port-wines/special-categories/",
+  "en": {
+   "q": "What is the difference between Vintage and LBV?",
+   "a": "Vintage is bottled 2 to 3 years after the harvest. LBV spends 4 to 6 years in wood."
+  },
+  "pt": {
+   "q": "Qual é a diferença entre Vintage e LBV?",
+   "a": "O Vintage é engarrafado 2 a 3 anos depois da vindima. O LBV passa 4 a 6 anos em madeira."
+  }
+ },
+ {
+  "id": "colheita",
+  "topic": "fortified",
+  "source": "https://www.ivdp.pt/en/wines/port-wines/special-categories/",
+  "en": {
+   "q": "What is a Colheita Port?",
+   "a": "A tawny from a single year, with at least 7 years in cask."
+  },
+  "pt": {
+   "q": "O que é um Porto Colheita?",
+   "a": "Um tawny de um só ano, com pelo menos 7 anos em casco."
+  }
+ },
+ {
+  "id": "alvarinho",
+  "topic": "aromas",
+  "source": "https://www.winesofportugal.com/en/portuguese-wines/grape-varieties-wine/alvarinho/",
+  "en": {
+   "q": "Which aromas and body do you expect from an Alvarinho?",
+   "a": "Peach and citrus, more body than other whites of its region, and it ages well."
+  },
+  "pt": {
+   "q": "Que aromas e que corpo esperas de um Alvarinho?",
+   "a": "Pêssego e citrinos, mais corpo do que outros brancos da região, e envelhece bem."
+  }
+ },
+ {
+  "id": "arinto-profile",
+  "topic": "aromas",
+  "source": "https://www.winesofportugal.com/en/portuguese-wines/grape-varieties-wine/arinto/",
+  "en": {
+   "q": "What gives an Arinto away in a blind tasting?",
+   "a": "High acidity, lemon and green apple."
+  },
+  "pt": {
+   "q": "O que denuncia um Arinto numa prova cega?",
+   "a": "Acidez alta, limão e maçã verde."
+  }
+ },
+ {
+  "id": "antao-vaz",
+  "topic": "aromas",
+  "source": "https://www.winesofportugal.com/en/portuguese-wines/grape-varieties-wine/antao-vaz/",
+  "en": {
+   "q": "What is an Antão Vaz like?",
+   "a": "Full-bodied, with tropical fruit and tangerine peel."
+  },
+  "pt": {
+   "q": "Como é um Antão Vaz?",
+   "a": "Encorpado, com fruta tropical e casca de tangerina."
+  }
+ },
+ {
+  "id": "touriga",
+  "topic": "aromas",
+  "source": "https://www.winesofportugal.com/en/portuguese-wines/grape-varieties-wine/touriga-nacional/",
+  "en": {
+   "q": "What do you look for in a Touriga Nacional?",
+   "a": "Deep colour, tannin, flowers and dark fruit."
+  },
+  "pt": {
+   "q": "O que procuras num Touriga Nacional?",
+   "a": "Cor profunda, tanino, flores e fruta preta."
+  }
+ },
+ {
+  "id": "baga-profile",
+  "topic": "aromas",
+  "source": "https://www.winesofportugal.com/en/portuguese-wines/grape-varieties-wine/baga/",
+  "en": {
+   "q": "What gives Baga away?",
+   "a": "High acidity and tannin. It ages well."
+  },
+  "pt": {
+   "q": "O que denuncia a Baga?",
+   "a": "Acidez e tanino altos. Envelhece bem."
+  }
+ },
+ {
+  "id": "fernao-pires-profile",
+  "topic": "aromas",
+  "source": "https://www.winesofportugal.com/en/portuguese-wines/grape-varieties-wine/fernao-pires-maria-gomes/",
+  "en": {
+   "q": "What is a Fernão Pires like?",
+   "a": "Aromatic, with citrus and rose. Drink it young."
+  },
+  "pt": {
+   "q": "Como é um Fernão Pires?",
+   "a": "Aromático, com citrinos e rosa. Bebe-se novo."
+  }
+ },
+ {
+  "id": "order",
+  "topic": "tasting",
+  "source": "https://www.oiv.int/node/4087/download/pdf",
+  "en": {
+   "q": "In which order are wines served in a tasting?",
+   "a": "Sparkling, whites, skin-contact whites, rosés, reds, sweet and fortified."
+  },
+  "pt": {
+   "q": "Por que ordem se servem os vinhos numa prova?",
+   "a": "Espumantes, brancos, curtimenta, rosés, tintos, doces e fortificados."
+  }
+ },
+ {
+  "id": "temperature",
+  "topic": "tasting",
+  "source": "https://www.oiv.int/node/4087/download/pdf",
+  "en": {
+   "q": "At what temperature do you taste whites and reds?",
+   "a": "Whites at 10 to 12 °C, reds at 15 to 18 °C."
+  },
+  "pt": {
+   "q": "A que temperatura se provam brancos e tintos?",
+   "a": "Brancos a 10 a 12 °C, tintos a 15 a 18 °C."
+  }
+ },
+ {
+  "id": "score-first",
+  "topic": "tasting",
+  "source": "https://www.oiv.int/node/4087/download/pdf",
+  "en": {
+   "q": "In a group tasting, when do you talk about the wine?",
+   "a": "Only after everyone has settled their own score alone."
+  },
+  "pt": {
+   "q": "Numa prova em grupo, quando se conversa sobre o vinho?",
+   "a": "Só depois de cada um fechar a sua nota sozinho."
+  }
+ },
+ {
+  "id": "judges",
+  "topic": "tasting",
+  "source": "https://ideas.repec.org/a/cup/jwecon/v3y2008i02p105-113_00.html",
+  "en": {
+   "q": "Why should you not trust a single score too much?",
+   "a": "At a large US competition, only about 10% of judges were consistent with the same wine poured three times."
+  },
+  "pt": {
+   "q": "Porque é que uma nota só vale o que vale?",
+   "a": "Num grande concurso nos EUA, só cerca de 10% dos jurados deram notas consistentes ao mesmo vinho servido três vezes."
+  }
+ }
+]

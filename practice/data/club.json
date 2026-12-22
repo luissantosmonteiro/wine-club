@@ -1,0 +1,4158 @@
+{
+ "updated": "2026-12-22",
+ "events": [
+  {
+   "id": "2025-01-16",
+   "date": "2025-01-16",
+   "host": "JPR",
+   "theme": "Monção / Melgaço",
+   "home": "JPR",
+   "location": "",
+   "attendees": [
+    "JPR",
+    "FL",
+    "AJ",
+    "JSh",
+    "JSi",
+    "JR",
+    "LSM"
+   ],
+   "wines": [
+    "quinta-do-regueiro-primitivo-white-2023",
+    "anselmo-mendes-parcela-unica-white-2021",
+    "pequenos-rebentos-touche-red-2021"
+   ],
+   "photos": [
+    "img/2025-01-16-1.jpg",
+    "img/2025-01-16-2.jpg"
+   ]
+  },
+  {
+   "id": "2025-02-20",
+   "date": "2025-02-20",
+   "host": "JR",
+   "theme": "Alentejo",
+   "home": "JR",
+   "location": "",
+   "attendees": [
+    "JR",
+    "FC",
+    "FL",
+    "JSi",
+    "JSh",
+    "LR",
+    "JPR"
+   ],
+   "wines": [
+    "cortes-de-cima-red-2020",
+    "mestre-daniel-xxvi-white-vinho-de-talha-2018",
+    "verdelho-da-malhadinha-white-2022"
+   ],
+   "photos": []
+  },
+  {
+   "id": "2025-03-20",
+   "date": "2025-03-20",
+   "host": "FC",
+   "theme": "",
+   "home": "FC",
+   "location": "",
+   "attendees": [
+    "FC",
+    "FL",
+    "JR",
+    "JSh",
+    "JPR"
+   ],
+   "wines": [
+    "grand-bella-red-2014"
+   ],
+   "photos": []
+  },
+  {
+   "id": "2025-04-11",
+   "date": "2025-04-11",
+   "host": "LR",
+   "theme": "Tapas",
+   "home": "LR",
+   "location": "",
+   "attendees": [
+    "LR",
+    "JPR",
+    "FL",
+    "FC",
+    "LSM",
+    "JR",
+    "JSh",
+    "AJ",
+    "JSi"
+   ],
+   "wines": [
+    "colheita-restrito-red",
+    "quinta-dos-termos-vinha-das-colmeias-red-2021",
+    "biaia-reserva-white-2019",
+    "70-30-edicao-limitada-white"
+   ],
+   "photos": [
+    "img/2025-04-11-1.jpg"
+   ]
+  },
+  {
+   "id": "2025-05-22",
+   "date": "2025-05-22",
+   "host": "FL",
+   "theme": "Vinificação e fortificados",
+   "home": "FL",
+   "location": "",
+   "attendees": [
+    "FL",
+    "AJ",
+    "JR",
+    "FC",
+    "JPR",
+    "LR",
+    "JSh",
+    "LSM"
+   ],
+   "wines": [],
+   "photos": []
+  },
+  {
+   "id": "2025-06-26",
+   "date": "2025-06-26",
+   "host": "LSM",
+   "theme": "Região de Lisboa",
+   "home": "FL",
+   "location": "",
+   "attendees": [
+    "LSM",
+    "FL",
+    "AJ",
+    "JSi",
+    "FC",
+    "LR",
+    "JR",
+    "JSh",
+    "JPR",
+    "JN"
+   ],
+   "wines": [
+    "manz-platonico-arinto-white-2021",
+    "quinta-do-boicao-grande-reserva-vinhas-velhas-white-2019",
+    "ramilo-colares-malvasia-white-2017",
+    "manz-platonico-edicao-solidaria-red-2019",
+    "quinta-dos-pesos-carcavelos-red-1995",
+    "torre-red-2017"
+   ],
+   "photos": [
+    "img/2025-06-26-1.jpg"
+   ]
+  },
+  {
+   "id": "2025-07-29",
+   "date": "2025-07-29",
+   "host": "JSh",
+   "theme": "Prova Cega",
+   "home": null,
+   "location": "Lisboa",
+   "attendees": [
+    "JSh",
+    "JN",
+    "JR",
+    "LR",
+    "LSM",
+    "JPR",
+    "JSi",
+    "AJ",
+    "BCT"
+   ],
+   "wines": [
+    "quinta-dos-castelares-grande-reserva-2020",
+    "marques-de-marialva-baga-reserva-2019",
+    "quinta-do-monte-xisto-2021",
+    "pera-grave-reserva-2020"
+   ],
+   "photos": [
+    "img/2025-07-29-1.jpg",
+    "img/2025-07-29-2.jpg"
+   ]
+  },
+  {
+   "id": "2025-09-13",
+   "date": "2025-09-13",
+   "host": "AJ",
+   "theme": "Vinhos do Alentejo",
+   "home": "AJ",
+   "location": "",
+   "attendees": [
+    "AJ",
+    "JSh",
+    "LR",
+    "JR",
+    "LSM",
+    "JPR"
+   ],
+   "wines": [
+    "ravasqueira-vinha-das-romas-blanc-de-noirs-2024",
+    "esporao-vinho-de-talha-2022",
+    "carmim-primitivo",
+    "pera-grave-reserva-2020"
+   ],
+   "photos": [
+    "img/2025-09-13-1.jpg"
+   ]
+  },
+  {
+   "id": "2025-10-19",
+   "date": "2025-10-19",
+   "host": null,
+   "theme": "Feira de vinhos na FIL",
+   "home": null,
+   "location": "FIL, Lisboa",
+   "attendees": [
+    "LSM",
+    "LR",
+    "JSi",
+    "JSh",
+    "FL",
+    "JR",
+    "AJ"
+   ],
+   "wines": [
+    "herdade-do-freixo-sauvignon-blanc-white",
+    "herdade-do-freixo-alvarinho-white",
+    "herdade-do-freixo-chardonnay-white",
+    "herdade-do-freixo-riesling-white",
+    "valados-de-melgaco-espumante-reserva-extra-bruto",
+    "valados-de-melgaco-natura-white",
+    "quinta-do-paral-arinto-white",
+    "quinta-do-paral-vinhas-velhas-white",
+    "quinta-do-paral-grande-reserva-magnum",
+    "grous-concrete-white",
+    "grous-concrete-red",
+    "quinta-das-bageiras-espumante-rose",
+    "quinta-das-bageiras-super-reserva-red",
+    "quinta-das-bageiras-branco-reserva-white",
+    "quinta-das-bageiras-pai-abel-red",
+    "quinta-das-bageiras-curtimenta",
+    "quinta-das-bageiras-avo-fausto-red",
+    "quinta-das-bageiras-garrafeira-red-2020",
+    "macanita-pala-pinta",
+    "macanita-vale-das-barcas",
+    "macanita-morgado-de-oliveira",
+    "macanita-crosta-calcaria-white",
+    "macanita-preta-red",
+    "macanita-enxarrama",
+    "macanita-porto-santo-sercial",
+    "macanita-porto-santo-estreito",
+    "macanita-acores-agronomica",
+    "macanita-acores-erupcao-vulcanica",
+    "quinta-do-reguengo-cortes-branco-white",
+    "quinta-do-reguengo-cortes-tinto-red",
+    "alves-de-sousa-pessoal-branco-white-2018",
+    "alves-de-sousa-memorias-red"
+   ],
+   "photos": []
+  },
+  {
+   "id": "2025-11-20",
+   "date": "2025-11-20",
+   "host": "JSi",
+   "theme": "Prova Cega",
+   "home": "JSi",
+   "location": "",
+   "attendees": [
+    "JSi",
+    "LSM",
+    "JR",
+    "JPR",
+    "AJ",
+    "JSh"
+   ],
+   "wines": [
+    "lobo-de-vasconcellos-lv-reserva-2021",
+    "aparte-ambar-orange",
+    "l-and-vineyards-2021",
+    "castelo-de-borba-2023"
+   ],
+   "photos": [
+    "img/2025-11-20-1.jpg"
+   ]
+  },
+  {
+   "id": "2025-11-26",
+   "date": "2025-11-26",
+   "host": null,
+   "theme": "",
+   "home": null,
+   "location": "Restaurante Coposteria",
+   "attendees": [
+    "LR",
+    "JSi",
+    "AJ",
+    "FL",
+    "FC",
+    "LSM",
+    "JPR",
+    "JSh",
+    "JR"
+   ],
+   "wines": [
+    "vicentino-sauvignon-blanc-2019",
+    "pera-grave-reserva-2019"
+   ],
+   "photos": []
+  },
+  {
+   "id": "2026-01-23",
+   "date": "2026-01-23",
+   "host": null,
+   "theme": "Jantar em restaurante",
+   "home": null,
+   "location": "Churrasqueira Dom Pedro, Ramada",
+   "attendees": [
+    "LR",
+    "LSM",
+    "JSh",
+    "FL",
+    "JR",
+    "JPR",
+    "FC",
+    "JSi",
+    "AJ"
+   ],
+   "wines": [
+    "principal-2013",
+    "van-zellers-vz-tinto-2023",
+    "herdade-do-rocim-clay-aged-2020",
+    "quinta-da-vedejosa-reserva-2014",
+    "casal-da-coelheira-mythos-2020",
+    "coliseu-2021",
+    "quinta-das-corricas-grande-reserva-vinhas-velhas-2019"
+   ],
+   "photos": []
+  },
+  {
+   "id": "2026-03-05",
+   "date": "2026-03-05",
+   "host": "JR",
+   "theme": "Vinhos espanhóis",
+   "home": "JR",
+   "location": "",
+   "attendees": [
+    "JR",
+    "LSM",
+    "JSh",
+    "AJ",
+    "JSi",
+    "LR",
+    "FC",
+    "JPR"
+   ],
+   "wines": [
+    "mestre-lucas-reserva-aragonez-2023",
+    "aalto-2022",
+    "quinta-do-pessegueiro-tinta-roriz-2021"
+   ],
+   "photos": [
+    "img/2026-03-05-1.jpg"
+   ]
+  },
+  {
+   "id": "2026-03-20",
+   "date": "2026-03-20",
+   "host": "FC",
+   "theme": "Best of Alentejo",
+   "home": null,
+   "location": "Lisboa",
+   "attendees": [
+    "FC",
+    "LSM",
+    "AJ",
+    "JR",
+    "JSh",
+    "JPR",
+    "LR",
+    "FL"
+   ],
+   "wines": [
+    "esporao-reserva-2023",
+    "pera-manca-white-2023",
+    "tapada-de-coelheiros-2020",
+    "dona-maria-grande-reserva-2019",
+    "mouchao-2017"
+   ],
+   "photos": []
+  },
+  {
+   "id": "2026-04-24",
+   "date": "2026-04-24",
+   "host": "JSh",
+   "theme": "Prova Cega",
+   "home": "JSh",
+   "location": "",
+   "attendees": [
+    "JSh",
+    "LSM",
+    "AJ",
+    "JSi",
+    "FC",
+    "JPR"
+   ],
+   "wines": [
+    "vicentino-pinot-noir-2019",
+    "arinto-dos-acores-antonio-macanita-2024",
+    "rocca-di-montemassi-2017",
+    "ktima-tselepos-blanc-de-gris-2022",
+    "murcas-reserva-2021"
+   ],
+   "photos": [
+    "img/2026-04-24-1.jpg"
+   ]
+  },
+  {
+   "id": "2026-05-29",
+   "date": "2026-05-29",
+   "host": "BCT",
+   "theme": "",
+   "home": "BCT",
+   "location": "",
+   "attendees": [
+    "BCT",
+    "AJ",
+    "FC",
+    "FL",
+    "JN",
+    "JR",
+    "JSh",
+    "JSi",
+    "JPR",
+    "LR",
+    "LSM",
+    "PO"
+   ],
+   "wines": [
+    "prophecy-sauvignon-blanc",
+    "barefoot-pinot-noir",
+    "agsu-premium-nar-serabi",
+    "yoichi-wine",
+    "apothic-inferno-2022",
+    "francis-coppola-diamond-collection-claret-2023",
+    "torres-salmos-porrera-2021",
+    "juggernaut-hillside-cabernet"
+   ],
+   "photos": [
+    "img/2026-05-29-1.jpg"
+   ]
+  },
+  {
+   "id": "2026-06-17",
+   "date": "2026-06-17",
+   "host": "LSM",
+   "theme": "Castas únicas da Ibéria",
+   "home": "LR",
+   "location": "",
+   "attendees": [
+    "LSM",
+    "LR",
+    "JSi",
+    "AJ",
+    "JSh",
+    "FL",
+    "JPR",
+    "BCT"
+   ],
+   "wines": [
+    "de-la-chapelle-premier-cru-brut-instinct",
+    "arinto-de-pedra-e-cal-2023",
+    "canada-dos-ladroes-verdelho-2023",
+    "mirabilis-2024",
+    "capellania-2020",
+    "serie-impar-sercialinho-2017"
+   ],
+   "photos": [
+    "img/2026-06-17-1.jpg",
+    "img/2026-06-17-2.jpg"
+   ]
+  },
+  {
+   "id": "2026-07-28",
+   "date": "2026-07-28",
+   "host": "JPR",
+   "theme": "Vinhos de verão",
+   "home": "JPR",
+   "location": "",
+   "attendees": [
+    "JPR",
+    "FC",
+    "AJ",
+    "LSM",
+    "BCT",
+    "JSh"
+   ],
+   "wines": [
+    "casal-da-manteiga-espumante-rose-trincadeira-2023",
+    "frei-gigante-terroir-vulcanico",
+    "vik-milla-cala-2021",
+    "vinha-da-palhota"
+   ],
+   "photos": [
+    "img/2026-07-28-1.jpg"
+   ]
+  },
+  {
+   "id": "2026-09-05",
+   "date": "2026-09-05",
+   "host": "FL",
+   "theme": "Special Edition, A verdadeira Rentrée",
+   "home": "FL",
+   "location": "",
+   "attendees": [
+    "FL",
+    "JSh",
+    "JN",
+    "LR",
+    "AJ",
+    "LSM"
+   ],
+   "wines": [
+    "kika-rose-2024",
+    "dosnon-recolte-noire",
+    "bollinger-special-cuvee",
+    "quinta-das-mares",
+    "arinto-dos-acores-antonio-macanita-2024",
+    "hugo-mendes-lisboa-fernao-pires-2024"
+   ],
+   "photos": [
+    "img/2026-09-05-1.jpg"
+   ]
+  },
+  {
+   "id": "2026-09-17",
+   "date": "2026-09-17",
+   "host": "JSi",
+   "theme": "Vinhos portugueses",
+   "home": "JPR",
+   "location": "",
+   "attendees": [
+    "JSi",
+    "JPR",
+    "LR",
+    "JN",
+    "FC",
+    "FL",
+    "AJ",
+    "JSh"
+   ],
+   "wines": [
+    "gusbourne-brut-reserve-2022",
+    "s-bernardo-alecrim",
+    "pacheca-tresor-rose",
+    "quinta-nova-reserva-terroir-blend-2020",
+    "pera-grave-2021",
+    "baga-baby-grande-reserva-2021"
+   ],
+   "photos": [
+    "img/2026-09-17-1.jpg"
+   ]
+  },
+  {
+   "id": "2026-10-23",
+   "date": "2026-10-23",
+   "host": "AJ",
+   "theme": "",
+   "home": null,
+   "location": "",
+   "attendees": [
+    "AJ",
+    "LSM",
+    "JSh",
+    "LR",
+    "JR",
+    "FC",
+    "JSi",
+    "JPR"
+   ],
+   "wines": [
+    "dona-berta-reserva-branco-rabigato-2024",
+    "hasso-2024",
+    "intro-2023",
+    "gaudio-classico",
+    "quinta-da-pedra-alta-reserva-tinto-2022"
+   ],
+   "photos": [
+    "img/2026-10-23-1.jpg"
+   ]
+  },
+  {
+   "id": "2026-11-28",
+   "date": "2026-11-28",
+   "host": "LR",
+   "theme": "Prova de brancos",
+   "home": "LR",
+   "location": "",
+   "attendees": [
+    "LR",
+    "JSh",
+    "JPR",
+    "LSM",
+    "JR"
+   ],
+   "wines": [
+    "fitapreta-o-iluminista-2024",
+    "macanita-mac-viosinho-2024",
+    "fita-da-fitapreta-2024"
+   ],
+   "photos": [
+    "img/2026-11-28-1.jpg"
+   ]
+  }
+ ],
+ "wines": [
+  {
+   "id": "70-30-edicao-limitada-white",
+   "name": "70 30 Edição Limitada White",
+   "producer": "",
+   "year": null,
+   "type": "white",
+   "region": "Beira Interior",
+   "regionBase": "Beira Interior",
+   "country": "Portugal",
+   "style": "light-white",
+   "varieties": [],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/pedro-martin-seventy-30-edicao-limitada-branco/w/8102724",
+    "rating": 4.1,
+    "count": 300,
+    "scope": "all"
+   }
+  },
+  {
+   "id": "aalto-2022",
+   "name": "Aalto 2022",
+   "producer": "Aalto (Mariano García)",
+   "year": 2022,
+   "type": "red",
+   "region": "Ribera del Duero",
+   "regionBase": "Ribera del Duero",
+   "country": "Spain",
+   "style": "full-red",
+   "varieties": [
+    "Tempranillo"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/aalto-aalto/w/23337",
+    "rating": 4.3,
+    "count": 3030,
+    "scope": "vintage"
+   }
+  },
+  {
+   "id": "alves-de-sousa-memorias-red",
+   "name": "Alves de Sousa Memórias Red",
+   "producer": "Alves de Sousa",
+   "year": null,
+   "type": "red",
+   "region": "Douro",
+   "regionBase": "Douro",
+   "country": "Portugal",
+   "style": "full-red",
+   "varieties": [],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/alves-de-sousa-memorias/w/1401743",
+    "rating": 4.6,
+    "count": 371,
+    "scope": "all"
+   }
+  },
+  {
+   "id": "alves-de-sousa-pessoal-branco-white-2018",
+   "name": "Alves de Sousa Pessoal Branco White 2018",
+   "producer": "Alves de Sousa",
+   "year": 2018,
+   "type": "white",
+   "region": "Douro",
+   "regionBase": "Douro",
+   "country": "Portugal",
+   "style": "rich-white",
+   "varieties": [
+    "Malvasia Fina",
+    "Viosinho",
+    "Gouveio"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/alves-de-sousa-pessoal-branco/w/3817636",
+    "rating": 4.2,
+    "count": 574,
+    "scope": "all"
+   }
+  },
+  {
+   "id": "anselmo-mendes-parcela-unica-white-2021",
+   "name": "Anselmo Mendes Parcela Única white 2021",
+   "producer": "Anselmo Mendes",
+   "year": 2021,
+   "type": "white",
+   "region": "Monção e Melgaço",
+   "regionBase": "Monção e Melgaço",
+   "country": "Portugal",
+   "style": "rich-white",
+   "varieties": [
+    "Alvarinho"
+   ],
+   "clubRating": 4.2,
+   "vivino": {
+    "url": "https://www.vivino.com/en/anselmo-mendes-parcela-unica-escolha/w/1497062",
+    "rating": 4.2,
+    "count": 577,
+    "scope": "vintage"
+   }
+  },
+  {
+   "id": "aparte-ambar-orange",
+   "name": "Aparte Âmbar Orange",
+   "producer": "Aparte",
+   "year": null,
+   "type": "white",
+   "region": "Península de Setúbal",
+   "regionBase": "Península de Setúbal",
+   "country": "Portugal",
+   "style": "aromatic-white",
+   "varieties": [
+    "Moscatel",
+    "Moscatel Roxo"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/aparte-ambar/w/9091530",
+    "rating": 4.3,
+    "count": 580,
+    "scope": "all"
+   }
+  },
+  {
+   "id": "apothic-inferno-2022",
+   "name": "Apothic Inferno 2022",
+   "producer": "Apothic",
+   "year": 2022,
+   "type": "red",
+   "region": "California",
+   "regionBase": "California",
+   "country": "USA",
+   "style": "full-red",
+   "varieties": [],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/apothic-inferno-aged-in-whiskey-barrels-limited-release/w/4828257",
+    "rating": 4.0,
+    "count": 881,
+    "scope": "vintage"
+   }
+  },
+  {
+   "id": "arinto-de-pedra-e-cal-2023",
+   "name": "Arinto de Pedra e Cal 2023",
+   "producer": "Lés a Lés (Jorge Rosa Santos)",
+   "year": 2023,
+   "type": "white",
+   "region": "Bucelas",
+   "regionBase": "Bucelas",
+   "country": "Portugal",
+   "style": "light-white",
+   "varieties": [
+    "Arinto"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "arinto-dos-acores-antonio-macanita-2024",
+   "name": "Arinto dos Açores António Maçanita 2024",
+   "producer": "António Maçanita",
+   "year": 2024,
+   "type": "white",
+   "region": "Pico, Açores",
+   "regionBase": "Açores",
+   "country": "Portugal",
+   "style": "light-white",
+   "varieties": [
+    "Arinto dos Açores"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "agsu-premium-nar-serabi",
+   "name": "Ağsu Premium Nar Şərabı",
+   "producer": "Azgranata",
+   "year": null,
+   "type": "fruit",
+   "region": "Ağsu",
+   "regionBase": "Ağsu",
+   "country": "Azerbaijan",
+   "style": "dessert",
+   "varieties": [],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "baga-baby-grande-reserva-2021",
+   "name": "Baga Baby Grande Reserva 2021",
+   "producer": "Ó21 (Rui Miguel Ventura)",
+   "year": 2021,
+   "type": "red",
+   "region": "Bairrada",
+   "regionBase": "Bairrada",
+   "country": "Portugal",
+   "style": "medium-red",
+   "varieties": [
+    "Baga"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "barefoot-pinot-noir",
+   "name": "Barefoot Pinot Noir",
+   "producer": "Barefoot",
+   "year": null,
+   "type": "red",
+   "region": "California",
+   "regionBase": "California",
+   "country": "USA",
+   "style": "light-red",
+   "varieties": [
+    "Pinot noir"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "biaia-reserva-white-2019",
+   "name": "Biaia Reserva White 2019",
+   "producer": "Biaia",
+   "year": 2019,
+   "type": "white",
+   "region": "Beira Interior",
+   "regionBase": "Beira Interior",
+   "country": "Portugal",
+   "style": "rich-white",
+   "varieties": [
+    "Roupeiro"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/quinta-da-biaia-reserva-branco/w/8070285",
+    "rating": 4.1,
+    "count": 84,
+    "scope": "vintage"
+   }
+  },
+  {
+   "id": "bollinger-special-cuvee",
+   "name": "Bollinger Special Cuvée",
+   "producer": "Bollinger",
+   "year": null,
+   "type": "sparkling",
+   "region": "Champagne",
+   "regionBase": "Champagne",
+   "country": "France",
+   "style": "sparkling",
+   "varieties": [
+    "Pinot noir",
+    "Chardonnay",
+    "Meunier"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/bollinger-special-cuvee-brut-ay-champagne/w/18929",
+    "rating": 4.3,
+    "count": 76541,
+    "scope": "all"
+   }
+  },
+  {
+   "id": "canada-dos-ladroes-verdelho-2023",
+   "name": "Canada dos Ladrões Verdelho 2023",
+   "producer": "Etnom",
+   "year": 2023,
+   "type": "white",
+   "region": "Pico, Açores",
+   "regionBase": "Açores",
+   "country": "Portugal",
+   "style": "light-white",
+   "varieties": [
+    "Verdelho"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "capellania-2020",
+   "name": "Capellanía 2020",
+   "producer": "Marqués de Murrieta",
+   "year": 2020,
+   "type": "white",
+   "region": "Rioja",
+   "regionBase": "Rioja",
+   "country": "Spain",
+   "style": "rich-white",
+   "varieties": [
+    "Viura"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/marques-de-murrieta-capellania-reserva/w/1173806",
+    "rating": 4.3,
+    "count": 218,
+    "scope": "vintage"
+   }
+  },
+  {
+   "id": "carmim-primitivo",
+   "name": "Carmim Primitivo",
+   "producer": "CARMIM (Reguengos de Monsaraz)",
+   "year": null,
+   "type": "red",
+   "region": "Alentejo (Vinho Regional Alentejano)",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "full-red",
+   "varieties": [
+    "Alicante Bouschet",
+    "Trincadeira",
+    "Aragonez",
+    "Castelão"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/carmim-primitivo/w/6725868",
+    "rating": 4.1,
+    "count": 761,
+    "scope": "all"
+   }
+  },
+  {
+   "id": "casal-da-coelheira-mythos-2020",
+   "name": "Casal da Coelheira Mythos 2020",
+   "producer": "Casal da Coelheira",
+   "year": 2020,
+   "type": "red",
+   "region": "Tejo",
+   "regionBase": "Tejo",
+   "country": "Portugal",
+   "style": "full-red",
+   "varieties": [
+    "Touriga Nacional",
+    "Cabernet Sauvignon",
+    "Touriga Franca"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/casal-da-coelheira-mythos/w/1254630",
+    "rating": 4.3,
+    "count": 319,
+    "scope": "vintage"
+   }
+  },
+  {
+   "id": "casal-da-manteiga-espumante-rose-trincadeira-2023",
+   "name": "Casal da Manteiga Espumante Rosé Trincadeira 2023",
+   "producer": "Casal da Manteiga",
+   "year": 2023,
+   "type": "sparkling",
+   "region": "Lisboa (Oeiras)",
+   "regionBase": "Lisboa",
+   "country": "Portugal",
+   "style": "sparkling",
+   "varieties": [
+    "Trincadeira"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "castelo-de-borba-2023",
+   "name": "Castelo de Borba 2023",
+   "producer": "Adega de Borba",
+   "year": 2023,
+   "type": "red",
+   "region": "Alentejo (DOC Alentejo, Borba)",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "medium-red",
+   "varieties": [
+    "Aragonez",
+    "Syrah",
+    "Alicante Bouschet"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "colheita-restrito-red",
+   "name": "Colheita Restrito Red",
+   "producer": "Restrito",
+   "year": null,
+   "type": "red",
+   "region": "Douro",
+   "regionBase": "Douro",
+   "country": "Portugal",
+   "style": "medium-red",
+   "varieties": [
+    "Touriga Nacional",
+    "Touriga Franca",
+    "Tinta Roriz"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/restrito-colheita-tinto/w/6764311",
+    "rating": 3.7,
+    "count": 106,
+    "scope": "all"
+   }
+  },
+  {
+   "id": "coliseu-2021",
+   "name": "Coliseu 2021",
+   "producer": "Coliseu (Hugo Linton)",
+   "year": 2021,
+   "type": "red",
+   "region": "Douro",
+   "regionBase": "Douro",
+   "country": "Portugal",
+   "style": "medium-red",
+   "varieties": [],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "cortes-de-cima-red-2020",
+   "name": "Cortes de Cima red 2020",
+   "producer": "Cortes de Cima",
+   "year": 2020,
+   "type": "red",
+   "region": "Alentejo",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "full-red",
+   "varieties": [
+    "Syrah",
+    "Touriga Nacional"
+   ],
+   "clubRating": 4.0,
+   "vivino": {
+    "url": "https://www.vivino.com/en/cortes-de-cima-tinto/w/1176611",
+    "rating": 4.1,
+    "count": 203,
+    "scope": "vintage"
+   }
+  },
+  {
+   "id": "de-la-chapelle-premier-cru-brut-instinct",
+   "name": "De La Chapelle Premier Cru Brut Instinct",
+   "producer": "De La Chapelle",
+   "year": null,
+   "type": "sparkling",
+   "region": "Champagne",
+   "regionBase": "Champagne",
+   "country": "France",
+   "style": "sparkling",
+   "varieties": [
+    "Pinot noir",
+    "Meunier",
+    "Chardonnay"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "dona-berta-reserva-branco-rabigato-2024",
+   "name": "Dona Berta Reserva Branco Rabigato 2024",
+   "producer": "Hernâni Verdelho (Dona Berta)",
+   "year": 2024,
+   "type": "white",
+   "region": "Douro",
+   "regionBase": "Douro",
+   "country": "Portugal",
+   "style": "light-white",
+   "varieties": [
+    "Rabigato"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "dona-maria-grande-reserva-2019",
+   "name": "Dona Maria Grande Reserva 2019",
+   "producer": "Júlio Bastos",
+   "year": 2019,
+   "type": "red",
+   "region": "Alentejo",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "full-red",
+   "varieties": [
+    "Alicante Bouschet",
+    "Petit Verdot",
+    "Syrah",
+    "Touriga Nacional"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/dona-maria-julio-bastos-grande-reserva/w/2774081",
+    "rating": 4.3,
+    "count": 297,
+    "scope": "vintage"
+   }
+  },
+  {
+   "id": "dosnon-recolte-noire",
+   "name": "Dosnon Récolte Noire",
+   "producer": "Dosnon",
+   "year": null,
+   "type": "sparkling",
+   "region": "Champagne (Côte des Bar)",
+   "regionBase": "Champagne",
+   "country": "France",
+   "style": "sparkling",
+   "varieties": [
+    "Pinot noir"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "esporao-reserva-2023",
+   "name": "Esporão Reserva 2023",
+   "producer": "Esporão",
+   "year": 2023,
+   "type": "white",
+   "region": "Alentejo",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "rich-white",
+   "varieties": [
+    "Antão Vaz",
+    "Arinto",
+    "Roupeiro"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/esporao-esporao-reserva-branco/w/1138731",
+    "rating": 4.1,
+    "count": 1784,
+    "scope": "vintage"
+   }
+  },
+  {
+   "id": "esporao-vinho-de-talha-2022",
+   "name": "Esporão Vinho de Talha 2022",
+   "producer": "Herdade do Esporão",
+   "year": 2022,
+   "type": "white",
+   "region": "Alentejo (DOC Alentejo, Vinho de Talha)",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "rich-white",
+   "varieties": [
+    "Diagalves",
+    "Rabo de Ovelha"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/esporao-vinho-de-talha-branco/w/6634141",
+    "rating": 3.9,
+    "count": 26,
+    "scope": "vintage"
+   }
+  },
+  {
+   "id": "fita-da-fitapreta-2024",
+   "name": "Fita da Fitapreta 2024",
+   "producer": "Fita Preta Vinhos (António Maçanita)",
+   "year": 2024,
+   "type": "red",
+   "region": "Alentejo",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "full-red",
+   "varieties": [],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/fitapreta-fita-da-fitapreta-tinto/w/9964124",
+    "rating": 4.1,
+    "count": 30,
+    "scope": "vintage"
+   }
+  },
+  {
+   "id": "fitapreta-o-iluminista-2024",
+   "name": "Fitapreta O Iluminista 2024",
+   "producer": "Fitapreta (António Maçanita)",
+   "year": 2024,
+   "type": "red",
+   "region": "Alentejo",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "medium-red",
+   "varieties": [
+    "Aragonez",
+    "Trincadeira",
+    "Alicante Bouschet"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "francis-coppola-diamond-collection-claret-2023",
+   "name": "Francis Coppola Diamond Collection Claret 2023",
+   "producer": "Francis Ford Coppola Winery",
+   "year": 2023,
+   "type": "red",
+   "region": "California",
+   "regionBase": "California",
+   "country": "USA",
+   "style": "full-red",
+   "varieties": [
+    "Cabernet Sauvignon"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/francis-ford-coppola-winery-diamond-collection-claret/w/1307035",
+    "rating": 4.1,
+    "count": 432,
+    "scope": "vintage"
+   }
+  },
+  {
+   "id": "frei-gigante-terroir-vulcanico",
+   "name": "Frei Gigante Terroir Vulcânico",
+   "producer": "Cooperativa Vitivinícola da Ilha do Pico",
+   "year": null,
+   "type": "white",
+   "region": "Pico, Açores",
+   "regionBase": "Açores",
+   "country": "Portugal",
+   "style": "light-white",
+   "varieties": [
+    "Arinto dos Açores",
+    "Verdelho",
+    "Terrantez do Pico"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "grand-bella-red-2014",
+   "name": "Grand Bella red 2014",
+   "producer": "Quinta de Bella",
+   "year": 2014,
+   "type": "red",
+   "region": "Dão",
+   "regionBase": "Dão",
+   "country": "Portugal",
+   "style": "full-red",
+   "varieties": [
+    "Pinot noir"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/dom-bella-grand-bella-pinot-noir/w/13183377",
+    "rating": 4.1,
+    "count": 25,
+    "scope": "all"
+   }
+  },
+  {
+   "id": "grous-concrete-red",
+   "name": "Grous Concrete Red",
+   "producer": "Herdade dos Grous",
+   "year": null,
+   "type": "red",
+   "region": "Alentejo",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "medium-red",
+   "varieties": [
+    "Alfrocheiro"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "grous-concrete-white",
+   "name": "Grous Concrete White",
+   "producer": "Herdade dos Grous",
+   "year": null,
+   "type": "white",
+   "region": "Alentejo",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "rich-white",
+   "varieties": [
+    "Arinto"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/herdade-dos-grous-concrete/w/10068272",
+    "rating": 4.2,
+    "count": 590,
+    "scope": "all"
+   }
+  },
+  {
+   "id": "gusbourne-brut-reserve-2022",
+   "name": "Gusbourne Brut Reserve 2022",
+   "producer": "Gusbourne",
+   "year": 2022,
+   "type": "sparkling",
+   "region": "Kent",
+   "regionBase": "Kent",
+   "country": "England",
+   "style": "sparkling",
+   "varieties": [
+    "Chardonnay",
+    "Pinot noir",
+    "Meunier"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/gusbourne-brut-reserve/w/2121565",
+    "rating": 4.1,
+    "count": 148,
+    "scope": "vintage"
+   }
+  },
+  {
+   "id": "gaudio-classico",
+   "name": "Gáudio Clássico",
+   "producer": "Ribafreixo Wines",
+   "year": null,
+   "type": "red",
+   "region": "Alentejo",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "full-red",
+   "varieties": [
+    "Aragonez",
+    "Alicante Bouschet",
+    "Touriga Nacional",
+    "Tinta Miúda"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "hasso-2024",
+   "name": "Hasso 2024",
+   "producer": "Kranemann Wine Estates",
+   "year": 2024,
+   "type": "white",
+   "region": "Douro",
+   "regionBase": "Douro",
+   "country": "Portugal",
+   "style": "light-white",
+   "varieties": [],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "herdade-do-freixo-alvarinho-white",
+   "name": "Herdade do Freixo Alvarinho White",
+   "producer": "Herdade do Freixo",
+   "year": null,
+   "type": "white",
+   "region": "Alentejo",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "light-white",
+   "varieties": [
+    "Alvarinho"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/herdade-do-freixo-alvarinho/w/6631539",
+    "rating": 4.0,
+    "count": 458,
+    "scope": "all"
+   }
+  },
+  {
+   "id": "herdade-do-freixo-chardonnay-white",
+   "name": "Herdade do Freixo Chardonnay White",
+   "producer": "Herdade do Freixo",
+   "year": null,
+   "type": "white",
+   "region": "Alentejo",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "rich-white",
+   "varieties": [
+    "Chardonnay"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/herdade-do-freixo-chardonnay/w/5554464",
+    "rating": 4.0,
+    "count": 1029,
+    "scope": "all"
+   }
+  },
+  {
+   "id": "herdade-do-freixo-riesling-white",
+   "name": "Herdade do Freixo Riesling White",
+   "producer": "Herdade do Freixo",
+   "year": null,
+   "type": "white",
+   "region": "Alentejo",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "aromatic-white",
+   "varieties": [
+    "Riesling"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/herdade-do-freixo-special-edition-riesling/w/10715730",
+    "rating": 4.0,
+    "count": 162,
+    "scope": "all"
+   }
+  },
+  {
+   "id": "herdade-do-freixo-sauvignon-blanc-white",
+   "name": "Herdade do Freixo Sauvignon Blanc White",
+   "producer": "Herdade do Freixo",
+   "year": 2025,
+   "type": "white",
+   "region": "Alentejo",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "light-white",
+   "varieties": [
+    "Sauvignon Blanc"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/herdade-do-freixo-sauvignon-blanc/w/5484693",
+    "rating": 3.9,
+    "count": 1120,
+    "scope": "all"
+   }
+  },
+  {
+   "id": "herdade-do-rocim-clay-aged-2020",
+   "name": "Herdade do Rocim Clay Aged 2020",
+   "producer": "Herdade do Rocim",
+   "year": 2020,
+   "type": "white",
+   "region": "Alentejo",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "rich-white",
+   "varieties": [
+    "Viosinho",
+    "Verdelho",
+    "Alvarinho"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "hugo-mendes-lisboa-fernao-pires-2024",
+   "name": "Hugo Mendes Lisboa Fernão Pires 2024",
+   "producer": "Hugo Mendes",
+   "year": 2024,
+   "type": "white",
+   "region": "Lisboa",
+   "regionBase": "Lisboa",
+   "country": "Portugal",
+   "style": "aromatic-white",
+   "varieties": [
+    "Fernão Pires"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "intro-2023",
+   "name": "Intro 2023",
+   "producer": "Raul Riba d'Ave",
+   "year": 2023,
+   "type": "white",
+   "region": "Douro",
+   "regionBase": "Douro",
+   "country": "Portugal",
+   "style": "light-white",
+   "varieties": [
+    "Viosinho",
+    "Rabigato",
+    "Códega do Larinho"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "juggernaut-hillside-cabernet",
+   "name": "Juggernaut Hillside Cabernet",
+   "producer": "Juggernaut",
+   "year": null,
+   "type": "red",
+   "region": "California",
+   "regionBase": "California",
+   "country": "USA",
+   "style": "full-red",
+   "varieties": [
+    "Cabernet Sauvignon"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/juggernaut-hillside-cabernet-sauvignon/w/6222395",
+    "rating": 4.2,
+    "count": 54573,
+    "scope": "all"
+   }
+  },
+  {
+   "id": "kika-rose-2024",
+   "name": "Kika Rosé 2024",
+   "producer": "Van Zellers & Co",
+   "year": 2024,
+   "type": "rosé",
+   "region": "Douro",
+   "regionBase": "Douro",
+   "country": "Portugal",
+   "style": "rosé",
+   "varieties": [],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "ktima-tselepos-blanc-de-gris-2022",
+   "name": "Ktima Tselepos Blanc de Gris 2022",
+   "producer": "Ktima Tselepos",
+   "year": 2022,
+   "type": "white",
+   "region": "Mantinia (Peloponeso)",
+   "regionBase": "Mantinia",
+   "country": "Greece",
+   "style": "aromatic-white",
+   "varieties": [
+    "Moschofilero"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "l-and-vineyards-2021",
+   "name": "L'AND Vineyards 2021",
+   "producer": "L'AND Vineyards",
+   "year": 2021,
+   "type": "red",
+   "region": "Alentejo (Vinho Regional Alentejano)",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "medium-red",
+   "varieties": [],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "lobo-de-vasconcellos-lv-reserva-2021",
+   "name": "Lobo de Vasconcellos LV Reserva 2021",
+   "producer": "Lobo de Vasconcellos Wines",
+   "year": 2021,
+   "type": "white",
+   "region": "Alentejo (Vinho Regional Alentejano)",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "rich-white",
+   "varieties": [
+    "Arinto",
+    "Verdelho"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "manz-platonico-arinto-white-2021",
+   "name": "Manz Platónico Arinto white 2021",
+   "producer": "Manz",
+   "year": 2021,
+   "type": "white",
+   "region": "Lisboa",
+   "regionBase": "Lisboa",
+   "country": "Portugal",
+   "style": "light-white",
+   "varieties": [
+    "Arinto"
+   ],
+   "clubRating": 4.0,
+   "vivino": {
+    "url": "https://www.vivino.com/en/pt-manz-platonico-arinto/w/11521813",
+    "rating": 4.0,
+    "count": 134,
+    "scope": "all"
+   }
+  },
+  {
+   "id": "manz-platonico-edicao-solidaria-red-2019",
+   "name": "Manz Platónico Edição Solidária red 2019",
+   "producer": "Manz",
+   "year": 2019,
+   "type": "red",
+   "region": "Lisboa",
+   "regionBase": "Lisboa",
+   "country": "Portugal",
+   "style": "medium-red",
+   "varieties": [
+    "Syrah",
+    "Touriga Nacional",
+    "Aragonez",
+    "Castelão"
+   ],
+   "clubRating": 3.9,
+   "vivino": {
+    "url": "https://www.vivino.com/en/pt-manz-platonico-edicao-solidaria-estremadura/w/11468361?ref=nav-search",
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "marques-de-marialva-baga-reserva-2019",
+   "name": "Marquês de Marialva Baga Reserva 2019",
+   "producer": "Adega de Cantanhede",
+   "year": 2019,
+   "type": "red",
+   "region": "Bairrada",
+   "regionBase": "Bairrada",
+   "country": "Portugal",
+   "style": "medium-red",
+   "varieties": [
+    "Baga"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/marques-de-marialva-baga-bairrada-reserva-tinto/w/1522830",
+    "rating": 4.0,
+    "count": 804,
+    "scope": "vintage"
+   }
+  },
+  {
+   "id": "macanita-acores-agronomica",
+   "name": "Maçanita Açores Agronómica",
+   "producer": "Azores Wine Company (António Maçanita)",
+   "year": null,
+   "type": "red",
+   "region": "Açores",
+   "regionBase": "Açores",
+   "country": "Portugal",
+   "style": "light-red",
+   "varieties": [
+    "Agronómica"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "macanita-acores-erupcao-vulcanica",
+   "name": "Maçanita Açores Erupção Vulcânica",
+   "producer": "Azores Wine Company (António Maçanita)",
+   "year": null,
+   "type": "red",
+   "region": "Açores",
+   "regionBase": "Açores",
+   "country": "Portugal",
+   "style": "light-red",
+   "varieties": [
+    "Malvarisco",
+    "Bastardo",
+    "Rufete",
+    "Saborinho",
+    "Agronómica",
+    "Aragonez",
+    "Castelão",
+    "Touriga Nacional"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/azores-wine-company-erupcao-vulcanica-tinto/w/11908357",
+    "rating": 4.0,
+    "count": 406,
+    "scope": "all"
+   }
+  },
+  {
+   "id": "macanita-crosta-calcaria-white",
+   "name": "Maçanita Crosta Calcária White",
+   "producer": "Companhia de Vinhos dos Profetas e dos Villões (António Maçanita)",
+   "year": null,
+   "type": "white",
+   "region": "Madeira (Porto Santo)",
+   "regionBase": "Madeira",
+   "country": "Portugal",
+   "style": "light-white",
+   "varieties": [
+    "Caracol"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/wines/177102029",
+    "rating": 4.4,
+    "count": 89,
+    "scope": "all"
+   }
+  },
+  {
+   "id": "macanita-enxarrama",
+   "name": "Maçanita Enxarrama",
+   "producer": "Fitapreta (António Maçanita)",
+   "year": null,
+   "type": "red",
+   "region": "Alentejo",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "full-red",
+   "varieties": [
+    "Alicante Bouschet"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "macanita-mac-viosinho-2024",
+   "name": "Maçanita MAC Viosinho 2024",
+   "producer": "Joana e António Maçanita",
+   "year": 2024,
+   "type": "white",
+   "region": "Douro",
+   "regionBase": "Douro",
+   "country": "Portugal",
+   "style": "rich-white",
+   "varieties": [
+    "Viosinho"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "macanita-morgado-de-oliveira",
+   "name": "Maçanita Morgado de Oliveira",
+   "producer": "Fitapreta (António Maçanita)",
+   "year": null,
+   "type": "white",
+   "region": "Alentejo",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "light-white",
+   "varieties": [
+    "Arinto"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/macanita-morgado-de-oliveira/w/12797796",
+    "rating": 4.4,
+    "count": 82,
+    "scope": "all"
+   }
+  },
+  {
+   "id": "macanita-pala-pinta",
+   "name": "Maçanita Pala Pinta",
+   "producer": "Maçanita Vinhos",
+   "year": null,
+   "type": "red",
+   "region": "Douro",
+   "regionBase": "Douro",
+   "country": "Portugal",
+   "style": "full-red",
+   "varieties": [
+    "Tinta Roriz",
+    "Touriga Nacional",
+    "Touriga Franca"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/wines/10567835",
+    "rating": 4.3,
+    "count": 84,
+    "scope": "all"
+   }
+  },
+  {
+   "id": "macanita-porto-santo-estreito",
+   "name": "Maçanita Porto Santo Estreito",
+   "producer": "Profetas e Villões (António Maçanita)",
+   "year": null,
+   "type": null,
+   "region": "Madeira (Porto Santo)",
+   "regionBase": "Madeira",
+   "country": "Portugal",
+   "style": null,
+   "varieties": [],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "macanita-porto-santo-sercial",
+   "name": "Maçanita Porto Santo Sercial",
+   "producer": "Profetas e Villões (António Maçanita)",
+   "year": null,
+   "type": "white",
+   "region": "Madeira (Porto Santo)",
+   "regionBase": "Madeira",
+   "country": "Portugal",
+   "style": "light-white",
+   "varieties": [
+    "Sercial"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "macanita-preta-red",
+   "name": "Maçanita Preta Red",
+   "producer": "Fitapreta (António Maçanita)",
+   "year": null,
+   "type": "red",
+   "region": "Alentejo",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "full-red",
+   "varieties": [
+    "Aragonez",
+    "Alicante Bouschet",
+    "Trincadeira",
+    "Castelão"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "macanita-vale-das-barcas",
+   "name": "Maçanita Vale das Barcas",
+   "producer": "Maçanita Vinhos",
+   "year": null,
+   "type": "white",
+   "region": "Douro",
+   "regionBase": "Douro",
+   "country": "Portugal",
+   "style": null,
+   "varieties": [],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "mestre-daniel-xxvi-white-vinho-de-talha-2018",
+   "name": "Mestre Daniel XXVI white (Vinho de Talha) 2018",
+   "producer": "Mestre Daniel",
+   "year": 2018,
+   "type": "white",
+   "region": "Alentejo",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "rich-white",
+   "varieties": [],
+   "clubRating": 4.1,
+   "vivino": {
+    "url": "https://www.vivino.com/en/xxvi-talhas-mestre-daniel-branco/w/7645384?year=2022",
+    "rating": 4.0,
+    "count": 34,
+    "scope": "vintage"
+   }
+  },
+  {
+   "id": "mestre-lucas-reserva-aragonez-2023",
+   "name": "Mestre Lucas Reserva Aragonez 2023",
+   "producer": "Kynaston Family Vineyards",
+   "year": 2023,
+   "type": "red",
+   "region": "Alentejo",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "medium-red",
+   "varieties": [
+    "Aragonez"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "mirabilis-2024",
+   "name": "Mirabilis 2024",
+   "producer": "Quinta Nova de Nossa Senhora do Carmo",
+   "year": 2024,
+   "type": "white",
+   "region": "Douro",
+   "regionBase": "Douro",
+   "country": "Portugal",
+   "style": "rich-white",
+   "varieties": [
+    "Viosinho",
+    "Gouveio"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/quinta-nova-de-nossa-senhora-do-carmo-mirabilis-branco-douro-white-wine/w/1488932",
+    "rating": 4.4,
+    "count": 43,
+    "scope": "vintage"
+   }
+  },
+  {
+   "id": "mouchao-2017",
+   "name": "Mouchão 2017",
+   "producer": "Herdade do Mouchão",
+   "year": 2017,
+   "type": "red",
+   "region": "Alentejo",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "full-red",
+   "varieties": [
+    "Alicante Bouschet",
+    "Trincadeira"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "murcas-reserva-2021",
+   "name": "Murças Reserva 2021",
+   "producer": "Quinta dos Murças (Esporão)",
+   "year": 2021,
+   "type": "red",
+   "region": "Douro",
+   "regionBase": "Douro",
+   "country": "Portugal",
+   "style": "medium-red",
+   "varieties": [
+    "Tinta Roriz",
+    "Tinta Amarela",
+    "Tinta Barroca",
+    "Touriga Nacional",
+    "Touriga Franca",
+    "Sousão"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/quinta-dos-murcas-reserva-douro/w/1198198",
+    "rating": 4.1,
+    "count": 244,
+    "scope": "vintage"
+   }
+  },
+  {
+   "id": "pacheca-tresor-rose",
+   "name": "Pacheca Trésor Rosé",
+   "producer": "Quinta da Pacheca",
+   "year": null,
+   "type": "rosé",
+   "region": "Dão",
+   "regionBase": "Dão",
+   "country": "Portugal",
+   "style": "rosé",
+   "varieties": [
+    "Alfrocheiro",
+    "Touriga Nacional"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "pequenos-rebentos-touche-red-2021",
+   "name": "Pequenos Rebentos Touché red 2021",
+   "producer": "Márcio Lopes",
+   "year": 2021,
+   "type": "red",
+   "region": "Monção e Melgaço",
+   "regionBase": "Monção e Melgaço",
+   "country": "Portugal",
+   "style": "light-red",
+   "varieties": [
+    "Trousseau",
+    "Alvarelhão",
+    "Caiño tinto"
+   ],
+   "clubRating": 4.1,
+   "vivino": {
+    "url": "https://www.vivino.com/en/marcio-lopes-pequenos-rebentos-touche/w/11024097",
+    "rating": 4.2,
+    "count": 53,
+    "scope": "all"
+   }
+  },
+  {
+   "id": "pera-manca-white-2022",
+   "name": "Pêra Manca White 2022",
+   "producer": "Pedro Baptista",
+   "year": 2022,
+   "type": "white",
+   "region": "Alentejo",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "rich-white",
+   "varieties": [
+    "Antão Vaz",
+    "Arinto"
+   ],
+   "clubRating": 4.5,
+   "vivino": {
+    "url": "https://www.vivino.com/en/cartuxa-pera-manca-branco/w/1870315",
+    "rating": 4.5,
+    "count": 932,
+    "scope": "vintage"
+   }
+  },
+  {
+   "id": "principal-2013",
+   "name": "Principal 2013",
+   "producer": "Colinas de São Lourenço",
+   "year": 2013,
+   "type": "red",
+   "region": "Bairrada",
+   "regionBase": "Bairrada",
+   "country": "Portugal",
+   "style": "full-red",
+   "varieties": [
+    "Cabernet Sauvignon",
+    "Touriga Nacional",
+    "Merlot"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "prophecy-sauvignon-blanc",
+   "name": "Prophecy Sauvignon Blanc",
+   "producer": "Prophecy",
+   "year": null,
+   "type": "white",
+   "region": "California",
+   "regionBase": "California",
+   "country": "USA",
+   "style": "light-white",
+   "varieties": [
+    "Sauvignon Blanc"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/prophecy-sauvignon-blanc/w/3504438",
+    "rating": 3.7,
+    "count": 7854,
+    "scope": "all"
+   }
+  },
+  {
+   "id": "pera-manca-white-2023",
+   "name": "Pêra Manca White 2023",
+   "producer": "Pedro Baptista",
+   "year": 2023,
+   "type": "white",
+   "region": "Alentejo",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "rich-white",
+   "varieties": [
+    "Antão Vaz",
+    "Arinto"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/cartuxa-pera-manca-branco/w/1870315",
+    "rating": 4.5,
+    "count": 342,
+    "scope": "vintage"
+   }
+  },
+  {
+   "id": "pera-grave-2021",
+   "name": "Pêra-Grave 2021",
+   "producer": "Pêra-Grave (Quinta de S. José de Peramanca)",
+   "year": 2021,
+   "type": "red",
+   "region": "Alentejo",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "full-red",
+   "varieties": [
+    "Alicante Bouschet",
+    "Touriga Nacional",
+    "Syrah"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "pera-grave-reserva-2019",
+   "name": "Pêra-Grave Reserva 2019",
+   "producer": "Pêra-Grave (Quinta de S. José de Peramanca)",
+   "year": 2019,
+   "type": "red",
+   "region": "Alentejo (Vinho Regional Alentejano)",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "full-red",
+   "varieties": [
+    "Touriga Nacional",
+    "Cabernet Sauvignon",
+    "Alicante Bouschet"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/pera-grave-reserva/w/2630148",
+    "rating": 4.3,
+    "count": 407,
+    "scope": "vintage"
+   }
+  },
+  {
+   "id": "pera-grave-reserva-2020",
+   "name": "Pêra-Grave Reserva 2020",
+   "producer": "Pêra-Grave (Quinta de S. José de Peramanca)",
+   "year": 2020,
+   "type": "red",
+   "region": "Alentejo (Vinho Regional Alentejano)",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "full-red",
+   "varieties": [
+    "Touriga Nacional",
+    "Cabernet Sauvignon",
+    "Alicante Bouschet"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/pera-grave-reserva/w/2630148",
+    "rating": 4.3,
+    "count": 183,
+    "scope": "vintage"
+   }
+  },
+  {
+   "id": "quinta-nova-reserva-terroir-blend-2020",
+   "name": "Quinta Nova Reserva Terroir Blend 2020",
+   "producer": "Quinta Nova de Nossa Senhora do Carmo",
+   "year": 2020,
+   "type": "red",
+   "region": "Douro",
+   "regionBase": "Douro",
+   "country": "Portugal",
+   "style": "medium-red",
+   "varieties": [
+    "Touriga Nacional",
+    "Touriga Franca",
+    "Tinta Roriz",
+    "Tinto Cão"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/quinta-nova-de-nossa-senhora-do-carmo-reserva-terroir-blend-douro/w/5842854",
+    "rating": 4.2,
+    "count": 901,
+    "scope": "vintage"
+   }
+  },
+  {
+   "id": "quinta-da-pedra-alta-reserva-tinto-2022",
+   "name": "Quinta da Pedra Alta Reserva Tinto 2022",
+   "producer": "Quinta da Pedra Alta",
+   "year": 2022,
+   "type": "red",
+   "region": "Douro",
+   "regionBase": "Douro",
+   "country": "Portugal",
+   "style": "full-red",
+   "varieties": [],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "quinta-da-vedejosa-reserva-2014",
+   "name": "Quinta da Vedejosa Reserva 2014",
+   "producer": "Amorim Queirós Vinhos",
+   "year": 2014,
+   "type": "red",
+   "region": "Douro",
+   "regionBase": "Douro",
+   "country": "Portugal",
+   "style": "medium-red",
+   "varieties": [],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "quinta-das-bageiras-avo-fausto-red",
+   "name": "Quinta das Bágeiras Avô Fausto Red",
+   "producer": "Quinta das Bágeiras",
+   "year": null,
+   "type": "red",
+   "region": "Bairrada",
+   "regionBase": "Bairrada",
+   "country": "Portugal",
+   "style": "medium-red",
+   "varieties": [
+    "Baga",
+    "Touriga Nacional"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/bageiras-avo-fausto-tinto/w/2563888",
+    "rating": 4.0,
+    "count": 1202,
+    "scope": "all"
+   }
+  },
+  {
+   "id": "quinta-das-bageiras-branco-reserva-white",
+   "name": "Quinta das Bágeiras Branco Reserva White",
+   "producer": "Quinta das Bágeiras",
+   "year": null,
+   "type": "white",
+   "region": "Bairrada",
+   "regionBase": "Bairrada",
+   "country": "Portugal",
+   "style": "rich-white",
+   "varieties": [
+    "Bical",
+    "Maria Gomes"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/bageiras-reserva-blanco/w/6825634",
+    "rating": 3.8,
+    "count": 269,
+    "scope": "all"
+   }
+  },
+  {
+   "id": "quinta-das-bageiras-curtimenta",
+   "name": "Quinta das Bágeiras Curtimenta",
+   "producer": "Quinta das Bágeiras",
+   "year": null,
+   "type": "white",
+   "region": "Bairrada",
+   "regionBase": "Bairrada",
+   "country": "Portugal",
+   "style": null,
+   "varieties": [],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "quinta-das-bageiras-espumante-rose",
+   "name": "Quinta das Bágeiras Espumante Rosé",
+   "producer": "Quinta das Bágeiras",
+   "year": null,
+   "type": "sparkling",
+   "region": "Bairrada",
+   "regionBase": "Bairrada",
+   "country": "Portugal",
+   "style": "sparkling",
+   "varieties": [
+    "Baga"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "quinta-das-bageiras-garrafeira-red-2020",
+   "name": "Quinta das Bágeiras Garrafeira Red 2020",
+   "producer": "Quinta das Bágeiras",
+   "year": 2020,
+   "type": "red",
+   "region": "Bairrada",
+   "regionBase": "Bairrada",
+   "country": "Portugal",
+   "style": "full-red",
+   "varieties": [
+    "Baga"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/bageiras-garrafeira-tinto/w/1874097",
+    "rating": 4.1,
+    "count": 78,
+    "scope": "vintage"
+   }
+  },
+  {
+   "id": "quinta-das-bageiras-pai-abel-red",
+   "name": "Quinta das Bágeiras Pai Abel Red",
+   "producer": "Quinta das Bágeiras",
+   "year": null,
+   "type": "red",
+   "region": "Bairrada",
+   "regionBase": "Bairrada",
+   "country": "Portugal",
+   "style": "full-red",
+   "varieties": [
+    "Baga"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/bageiras-pai-abel-tinto/w/4960631",
+    "rating": 4.4,
+    "count": 420,
+    "scope": "all"
+   }
+  },
+  {
+   "id": "quinta-das-bageiras-super-reserva-red",
+   "name": "Quinta das Bágeiras Super Reserva Red",
+   "producer": "Quinta das Bágeiras",
+   "year": null,
+   "type": "red",
+   "region": "Bairrada",
+   "regionBase": "Bairrada",
+   "country": "Portugal",
+   "style": null,
+   "varieties": [],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "quinta-das-corricas-grande-reserva-vinhas-velhas-2019",
+   "name": "Quinta das Corriças Grande Reserva Vinhas Velhas 2019",
+   "producer": "Quinta das Corriças",
+   "year": 2019,
+   "type": "red",
+   "region": "Trás-os-Montes",
+   "regionBase": "Trás-os-Montes",
+   "country": "Portugal",
+   "style": "full-red",
+   "varieties": [],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "quinta-das-mares",
+   "name": "Quinta das Marés",
+   "producer": "Quinta das Marés",
+   "year": null,
+   "type": "white",
+   "region": "Alenquer",
+   "regionBase": "Alenquer",
+   "country": "Portugal",
+   "style": "light-white",
+   "varieties": [
+    "Jampal",
+    "Vital"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/les-a-les-quinta-das-mares-branco/w/11108044",
+    "rating": 4.2,
+    "count": 292,
+    "scope": "all"
+   }
+  },
+  {
+   "id": "quinta-do-boicao-grande-reserva-vinhas-velhas-white-2019",
+   "name": "Quinta do Boição Grande Reserva Vinhas Velhas white 2019",
+   "producer": "Quinta do Boição",
+   "year": 2019,
+   "type": "white",
+   "region": "Bucelas",
+   "regionBase": "Bucelas",
+   "country": "Portugal",
+   "style": "rich-white",
+   "varieties": [
+    "Arinto"
+   ],
+   "clubRating": 4.3,
+   "vivino": {
+    "url": "https://www.vivino.com/en/boicao-grande-reserva-vinhas-velhas-bucelas/w/5837226?ref=nav-search",
+    "rating": 4.3,
+    "count": 77,
+    "scope": "vintage"
+   }
+  },
+  {
+   "id": "quinta-do-monte-xisto-2021",
+   "name": "Quinta do Monte Xisto 2021",
+   "producer": "Quinta do Monte Xisto (João Nicolau de Almeida)",
+   "year": 2021,
+   "type": "red",
+   "region": "Douro (Vila Nova de Foz Côa)",
+   "regionBase": "Douro",
+   "country": "Portugal",
+   "style": "full-red",
+   "varieties": [
+    "Touriga Nacional",
+    "Touriga Franca",
+    "Sousão"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/nicolau-de-almeida-quinta-do-monte-xisto-tinto/w/1846109",
+    "rating": 4.4,
+    "count": 124,
+    "scope": "vintage"
+   }
+  },
+  {
+   "id": "quinta-do-paral-arinto-white",
+   "name": "Quinta do Paral Arinto White",
+   "producer": "Quinta do Paral",
+   "year": null,
+   "type": "white",
+   "region": "Alentejo (Vidigueira)",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "light-white",
+   "varieties": [
+    "Arinto"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "quinta-do-paral-grande-reserva-magnum",
+   "name": "Quinta do Paral Grande Reserva Magnum",
+   "producer": "Quinta do Paral",
+   "year": null,
+   "type": "white",
+   "region": "Alentejo (Vidigueira)",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "rich-white",
+   "varieties": [
+    "Antão Vaz",
+    "Arinto"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "quinta-do-paral-vinhas-velhas-white",
+   "name": "Quinta do Paral Vinhas Velhas White",
+   "producer": "Quinta do Paral",
+   "year": null,
+   "type": "white",
+   "region": "Alentejo (Vidigueira)",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "rich-white",
+   "varieties": [
+    "Antão Vaz",
+    "Perrum"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/wines/162569583",
+    "rating": 4.2,
+    "count": 645,
+    "scope": "all"
+   }
+  },
+  {
+   "id": "quinta-do-pessegueiro-tinta-roriz-2021",
+   "name": "Quinta do Pessegueiro Tinta Roriz 2021",
+   "producer": "Quinta do Pessegueiro (Domaines Roger Zannier)",
+   "year": 2021,
+   "type": "red",
+   "region": "Douro",
+   "regionBase": "Douro",
+   "country": "Portugal",
+   "style": "medium-red",
+   "varieties": [
+    "Tinta Roriz"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "quinta-do-regueiro-primitivo-white-2023",
+   "name": "Quinta do Regueiro Primitivo white 2023",
+   "producer": "Quinta do Regueiro",
+   "year": 2023,
+   "type": "white",
+   "region": "Monção e Melgaço",
+   "regionBase": "Monção e Melgaço",
+   "country": "Portugal",
+   "style": "light-white",
+   "varieties": [],
+   "clubRating": 4.2,
+   "vivino": {
+    "url": "https://www.vivino.com/en/regueiro-primitivo-alvarinho/w/3120603",
+    "rating": 4.2,
+    "count": 189,
+    "scope": "vintage"
+   }
+  },
+  {
+   "id": "quinta-do-reguengo-cortes-branco-white",
+   "name": "Quinta do Reguengo Cortes Branco White",
+   "producer": "Quinta do Reguengo",
+   "year": null,
+   "type": "white",
+   "region": "Douro",
+   "regionBase": "Douro",
+   "country": "Portugal",
+   "style": "rich-white",
+   "varieties": [
+    "Viosinho",
+    "Rabigato",
+    "Gouveio"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "quinta-do-reguengo-cortes-tinto-red",
+   "name": "Quinta do Reguengo Cortes Tinto Red",
+   "producer": "Quinta do Reguengo",
+   "year": null,
+   "type": "red",
+   "region": "Douro",
+   "regionBase": "Douro",
+   "country": "Portugal",
+   "style": "full-red",
+   "varieties": [
+    "Touriga Nacional",
+    "Touriga Franca",
+    "Tinta Roriz"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "quinta-dos-castelares-grande-reserva-2020",
+   "name": "Quinta dos Castelares Grande Reserva 2020",
+   "producer": "Quinta dos Castelares",
+   "year": 2020,
+   "type": "red",
+   "region": "Douro",
+   "regionBase": "Douro",
+   "country": "Portugal",
+   "style": "full-red",
+   "varieties": [
+    "Tinta Roriz",
+    "Touriga Franca",
+    "Touriga Nacional"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/quinta-dos-castelares-grande-reserva-douro/w/3985150",
+    "rating": 4.3,
+    "count": 447,
+    "scope": "vintage"
+   }
+  },
+  {
+   "id": "quinta-dos-pesos-carcavelos-red-1995",
+   "name": "Quinta dos Pesos Carcavelos red 1995",
+   "producer": "Howard's Folly Casa Manoel Boullosa",
+   "year": 1995,
+   "type": "red",
+   "region": "Carcavelos",
+   "regionBase": "Carcavelos",
+   "country": "Portugal",
+   "style": "dessert",
+   "varieties": [
+    "Ramisco"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/pt-folly-casa-manoel-boullosa-quinta-dos-pesos-vinho-generoso/w/1286334?year=1995",
+    "rating": 4.4,
+    "count": 142,
+    "scope": "vintage"
+   }
+  },
+  {
+   "id": "quinta-dos-termos-vinha-das-colmeias-red-2021",
+   "name": "Quinta dos Termos Vinha das Colmeias Red 2021",
+   "producer": "Quinta dos Termos",
+   "year": 2021,
+   "type": "red",
+   "region": "Beira Interior",
+   "regionBase": "Beira Interior",
+   "country": "Portugal",
+   "style": "medium-red",
+   "varieties": [
+    "Alfrocheiro"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/termos-reserva-vinha-das-colmeias-tinto/w/6762706",
+    "rating": 4.1,
+    "count": 245,
+    "scope": "vintage"
+   }
+  },
+  {
+   "id": "ramilo-colares-malvasia-white-2017",
+   "name": "Ramilo Colares Malvasia white 2017",
+   "producer": "Casal do Ramilo",
+   "year": 2017,
+   "type": "white",
+   "region": "Colares",
+   "regionBase": "Colares",
+   "country": "Portugal",
+   "style": "light-white",
+   "varieties": [
+    "Malvasia"
+   ],
+   "clubRating": 4.6,
+   "vivino": {
+    "url": "https://www.vivino.com/en/casal-do-ramilo-malvasia/w/7648560?year=2017",
+    "rating": 4.6,
+    "count": 57,
+    "scope": "vintage"
+   }
+  },
+  {
+   "id": "ravasqueira-vinha-das-romas-blanc-de-noirs-2024",
+   "name": "Ravasqueira Vinha das Romãs Blanc de Noirs 2024",
+   "producer": "Monte da Ravasqueira",
+   "year": 2024,
+   "type": "white",
+   "region": "Alentejo (Vinho Regional Alentejano)",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "rich-white",
+   "varieties": [
+    "Syrah",
+    "Touriga Franca"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/ravasqueira-vinha-das-romas-blanc-de-noirs/w/9794936",
+    "rating": 4.2,
+    "count": 76,
+    "scope": "vintage"
+   }
+  },
+  {
+   "id": "rocca-di-montemassi-2017",
+   "name": "Rocca di Montemassi 2017",
+   "producer": "Rocca di Montemassi",
+   "year": 2017,
+   "type": "red",
+   "region": "Maremma Toscana",
+   "regionBase": "Maremma Toscana",
+   "country": "Italy",
+   "style": "full-red",
+   "varieties": [
+    "Cabernet Sauvignon",
+    "Syrah",
+    "Merlot"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "s-bernardo-alecrim",
+   "name": "S. Bernardo Alecrim",
+   "producer": "Quinta de S. Bernardo",
+   "year": null,
+   "type": "white",
+   "region": "Douro",
+   "regionBase": "Douro",
+   "country": "Portugal",
+   "style": "light-white",
+   "varieties": [],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "serie-impar-sercialinho-2017",
+   "name": "Série Ímpar Sercialinho 2017",
+   "producer": "Sogrape (António Braga)",
+   "year": 2017,
+   "type": "white",
+   "region": "Bairrada",
+   "regionBase": "Bairrada",
+   "country": "Portugal",
+   "style": "light-white",
+   "varieties": [
+    "Sercialinho"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "tapada-de-coelheiros-2020",
+   "name": "Tapada de Coelheiros 2020",
+   "producer": "Herdade dos Coelheiros",
+   "year": 2020,
+   "type": "red",
+   "region": "Alentejo",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "full-red",
+   "varieties": [
+    "Cabernet Sauvignon",
+    "Alicante Bouschet"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "torre-red-2017",
+   "name": "Torre red 2017",
+   "producer": "Esporão",
+   "year": 2017,
+   "type": "red",
+   "region": "Alentejo",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "medium-red",
+   "varieties": [
+    "Syrah",
+    "Alicante Bouschet",
+    "Touriga Nacional",
+    "Aragonez"
+   ],
+   "clubRating": 4.4,
+   "vivino": {
+    "url": "https://www.vivino.com/en/esporao-torre-tinto/w/1386245?year=2017&price_id=40649523",
+    "rating": 4.5,
+    "count": 280,
+    "scope": "vintage"
+   }
+  },
+  {
+   "id": "torres-salmos-porrera-2021",
+   "name": "Torres Salmos Porrera 2021",
+   "producer": "Familia Torres",
+   "year": 2021,
+   "type": "red",
+   "region": "Priorat",
+   "regionBase": "Priorat",
+   "country": "Spain",
+   "style": "medium-red",
+   "varieties": [
+    "Cariñena",
+    "Garnacha"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "valados-de-melgaco-espumante-reserva-extra-bruto",
+   "name": "Valados de Melgaço Espumante Reserva Extra Bruto",
+   "producer": "Valados de Melgaço",
+   "year": null,
+   "type": "sparkling",
+   "region": "Monção e Melgaço",
+   "regionBase": "Monção e Melgaço",
+   "country": "Portugal",
+   "style": "sparkling",
+   "varieties": [
+    "Alvarinho"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/valados-de-melgaco-reserva-alvarinho-extra-bruto/w/5678028",
+    "rating": 4.0,
+    "count": 424,
+    "scope": "all"
+   }
+  },
+  {
+   "id": "valados-de-melgaco-natura-white",
+   "name": "Valados de Melgaço Natura White",
+   "producer": "Valados de Melgaço",
+   "year": null,
+   "type": "white",
+   "region": "Monção e Melgaço",
+   "regionBase": "Monção e Melgaço",
+   "country": "Portugal",
+   "style": "light-white",
+   "varieties": [
+    "Alvarinho"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "van-zellers-vz-tinto-2023",
+   "name": "Van Zellers VZ Tinto 2023",
+   "producer": "Van Zellers & Co",
+   "year": 2023,
+   "type": "red",
+   "region": "Douro",
+   "regionBase": "Douro",
+   "country": "Portugal",
+   "style": "medium-red",
+   "varieties": [
+    "Tinta Roriz",
+    "Tinta Barroca",
+    "Sousão",
+    "Rufete",
+    "Tinta Francisca",
+    "Touriga Nacional",
+    "Touriga Franca"
+   ],
+   "clubRating": 4.3,
+   "vivino": {
+    "url": "https://www.vivino.com/wines/175026069",
+    "rating": 4.3,
+    "count": 126,
+    "scope": "vintage"
+   }
+  },
+  {
+   "id": "verdelho-da-malhadinha-white-2022",
+   "name": "Verdelho da Malhadinha white 2022",
+   "producer": "Malhadinha Nova",
+   "year": 2022,
+   "type": "white",
+   "region": "Alentejo",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "light-white",
+   "varieties": [
+    "Verdelho"
+   ],
+   "clubRating": 3.9,
+   "vivino": {
+    "url": "https://www.vivino.com/en/herdade-da-malhadinha-nova-verdelho-da-peceguina-alentejano/w/1395415",
+    "rating": 3.9,
+    "count": 80,
+    "scope": "vintage"
+   }
+  },
+  {
+   "id": "vicentino-pinot-noir-2019",
+   "name": "Vicentino Pinot Noir 2019",
+   "producer": "Vicentino",
+   "year": 2019,
+   "type": "red",
+   "region": "Alentejo (Costa Vicentina)",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "light-red",
+   "varieties": [
+    "Pinot noir"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "vicentino-sauvignon-blanc-2019",
+   "name": "Vicentino Sauvignon Blanc 2019",
+   "producer": "Vicentino",
+   "year": 2019,
+   "type": "white",
+   "region": "Alentejo (Costa Vicentina)",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "light-white",
+   "varieties": [
+    "Sauvignon Blanc"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/vicentino-alentejo-sauvignon-blanc/w/3468156",
+    "rating": 3.9,
+    "count": 636,
+    "scope": "vintage"
+   }
+  },
+  {
+   "id": "vik-milla-cala-2021",
+   "name": "Vik Milla Cala 2021",
+   "producer": "Vik",
+   "year": 2021,
+   "type": "red",
+   "region": "Millahue (Cachapoal)",
+   "regionBase": "Millahue",
+   "country": "Chile",
+   "style": "full-red",
+   "varieties": [
+    "Cabernet Sauvignon",
+    "Carmenère",
+    "Syrah",
+    "Merlot",
+    "Cabernet Franc"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/vik-winery-milla-cala/w/4669239",
+    "rating": 4.2,
+    "count": 4190,
+    "scope": "vintage"
+   }
+  },
+  {
+   "id": "vinha-da-palhota",
+   "name": "Vinha da Palhota",
+   "producer": "Herdade dos Casarões",
+   "year": null,
+   "type": "red",
+   "region": "Alentejo",
+   "regionBase": "Alentejo",
+   "country": "Portugal",
+   "style": "full-red",
+   "varieties": [
+    "Petit Verdot",
+    "Alicante Bouschet"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "yoichi-wine",
+   "name": "Yoichi Wine",
+   "producer": "Yoichi Winery (Nippon Seishu)",
+   "year": null,
+   "type": "red",
+   "region": "Yoichi, Hokkaido",
+   "regionBase": "Hokkaido",
+   "country": "Japan",
+   "style": "light-red",
+   "varieties": [
+    "Zweigelt"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  }
+ ],
+ "varieties": [
+  {
+   "id": "agronomica",
+   "name": "Agronómica",
+   "color": "red",
+   "origin": "Portugal (Azores)",
+   "regions": "Açores (Pico)",
+   "skin": "medium",
+   "flavours": "red fruit, salinity",
+   "about": "Red grape planted in the Azores, used by Azores Wine Company in light, salty island reds.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Light",
+    "tannins": "Low-medium",
+    "acidity": "High",
+    "abv": "12–13.5%"
+   }
+  },
+  {
+   "id": "alfrocheiro",
+   "name": "Alfrocheiro",
+   "color": "red",
+   "aka": "Alfrocheiro Preto",
+   "origin": "Portugal (Dão)",
+   "regions": "Dão, Alentejo, Tejo, Palmela",
+   "skin": "medium",
+   "flavours": "blackberry, ripe strawberry, berry fruit",
+   "about": "Originally from the Dão and now planted further south in the Alentejo, Tejo and Palmela. Gives richly coloured, full-bodied reds with firm but ripe tannins and a good balance of alcohol and acidity, which it keeps even in hot climates. The vine is vigorous, needs careful canopy management and is prone to oidium and botrytis.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Medium-full",
+    "tannins": "Medium",
+    "acidity": "Medium-high",
+    "abv": "13–14%"
+   },
+   "source": "https://vinha.co.uk/wiki-vinha/wine-varietal/alfrocheiro-2"
+  },
+  {
+   "id": "alicante-bouschet",
+   "name": "Alicante Bouschet"
+  },
+  {
+   "id": "alvarelhao",
+   "name": "Alvarelhão"
+  },
+  {
+   "id": "alvarinho",
+   "name": "Alvarinho",
+   "color": "white",
+   "aka": "Albariño",
+   "skin": "thick/medium/thin",
+   "flavours": "peach, lemon, passion fruit, lychee, orange peel, jasmine",
+   "about": "One of the most admirable Portuguese varieties, originating from the northwestern Iberian Peninsula. It produces unique and easily identifiable wines with a strong personality and temperament. It is a vigorous variety that requires some care in controlling its vegetative growth, though it is a low-yielding grape, with small bunches and a high proportion of seeds. Historically, it was one of the first Portuguese varieties to be bottled as a single varietal, responsible for the success of wines from the sub-region of Monção e Melgaço. Alvarinho produces wines with high alcoholic potential, perfumed and delicate, with diverse aromatic notes of peach, lemon, passion fruit, lychee, orange peel, jasmine, orange blossom and lemon verbena. It has an enormous ageing potential, capable of living in perfect health for at least ten years.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Light",
+    "tannins": "No",
+    "acidity": "High",
+    "abv": "11.5–13.5%"
+   }
+  },
+  {
+   "id": "antao-vaz",
+   "name": "Antão Vaz"
+  },
+  {
+   "id": "aragonez",
+   "name": "Aragonez"
+  },
+  {
+   "id": "arinto-dos-acores",
+   "name": "Arinto dos Açores",
+   "color": "white",
+   "origin": "Portugal (Azores)",
+   "regions": "Pico, Azores",
+   "skin": "thick",
+   "flavours": "lemon, saline, flint",
+   "about": "Azores variety, distinct from mainland Arinto, grown on volcanic soils in walled 'currais' on Pico. Very high acidity and a salty, mineral character; also used for traditional fortified Pico wines.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Medium",
+    "tannins": "No",
+    "acidity": "High",
+    "abv": "12–13%"
+   }
+  },
+  {
+   "id": "arinto",
+   "name": "Arinto"
+  },
+  {
+   "id": "baga",
+   "name": "Baga",
+   "color": "red",
+   "aka": "Tinta da Bairrada",
+   "origin": "Portugal",
+   "regions": "Bairrada, Dão, Beiras",
+   "skin": "thick",
+   "flavours": "black plum, berry fruit, coffee, tobacco, smoke",
+   "about": "The signature grape of Bairrada, also found across the Beiras including Dão. Small, thick-skinned berries give very tannic, high-acid juice. It ripens late, rots easily with September rain and grows exuberant foliage, so quality takes a lot of vineyard work. It does best on clay soils with good sun. Young wines can be astringent, but the best age for decades, softening and gaining dried-fruit, herb and cedar notes. Early-picked Baga also makes excellent sparkling wine.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Medium-full",
+    "tannins": "High",
+    "acidity": "High",
+    "abv": "12–13.5%"
+   },
+   "source": "https://vinha.co.uk/wiki-vinha/wine-varietal/baga-2"
+  },
+  {
+   "id": "bastardo",
+   "name": "Bastardo",
+   "color": "red",
+   "aka": "Trousseau",
+   "origin": "France (Jura)",
+   "regions": "Douro, Açores, Madeira",
+   "skin": "thin",
+   "flavours": "red fruit, light",
+   "about": "Portuguese name for Trousseau. See that note for the full profile. Light-coloured, early-ripening red found in old Douro and island vineyards.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Light",
+    "tannins": "Low-medium",
+    "acidity": "Medium",
+    "abv": "12–13.5%"
+   }
+  },
+  {
+   "id": "bical",
+   "name": "Bical",
+   "color": "white",
+   "aka": "Borrado das Moscas",
+   "origin": "Portugal",
+   "regions": "Bairrada, Dão",
+   "skin": "thin",
+   "flavours": "citrus, apricot, floral, mineral",
+   "about": "Bairrada and Dão white grape with fresh acidity. Used in still blends with Maria Gomes and is a key base for Bairrada sparkling wines. Gains honeyed, mineral complexity with age.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Light-medium",
+    "tannins": "Low",
+    "acidity": "High",
+    "abv": "12–13.5%"
+   }
+  },
+  {
+   "id": "cabernet-franc",
+   "name": "Cabernet Franc",
+   "color": "red",
+   "origin": "France",
+   "regions": "Loire, Bordeaux",
+   "skin": "medium",
+   "flavours": "red berries, bell pepper, violet, graphite",
+   "about": "Parent of Cabernet Sauvignon; lighter and more aromatic, with leafy and floral notes; varietal in the Loire, blending grape in Bordeaux.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Medium",
+    "tannins": "Medium",
+    "acidity": "Medium-high",
+    "abv": "12.5–14%"
+   }
+  },
+  {
+   "id": "cabernet-sauvignon",
+   "name": "Cabernet Sauvignon",
+   "color": "red",
+   "origin": "France (Bordeaux)",
+   "regions": "Bordeaux, worldwide",
+   "skin": "thick",
+   "flavours": "blackcurrant, tomato leaf, dark spice, cedar",
+   "about": "Born in Bordeaux and now planted almost everywhere; probably the most famous red grape in the world. Deep colour, firm tannin and full body, with blackcurrant, leafy, spicy and cedar notes. In Portugal it appears mostly in blends, for example in Bairrada and the Alentejo.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Full",
+    "tannins": "High",
+    "acidity": "Medium-high",
+    "abv": "13.5–15%"
+   },
+   "source": "https://vinha.co.uk/wiki-vinha/wine-varietal/cabernet-sauvignon-2"
+  },
+  {
+   "id": "caino-tinto",
+   "name": "Caiño tinto"
+  },
+  {
+   "id": "caracol",
+   "name": "Caracol",
+   "color": "white",
+   "aka": "Uva Caracol",
+   "origin": "Portugal (Madeira, Porto Santo)",
+   "regions": "Porto Santo, Madeira",
+   "skin": "medium",
+   "flavours": "citrus, saline, chalky",
+   "about": "White grape almost exclusive to the island of Porto Santo, traditionally sent to Madeira wine blends. António Maçanita's Companhia de Vinhos dos Profetas e dos Villões made the first 100% Caracol wines, showing a tense, saline and mineral white.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Light-medium",
+    "tannins": "Low",
+    "acidity": "High",
+    "abv": "12–13%"
+   }
+  },
+  {
+   "id": "carinena",
+   "name": "Cariñena",
+   "color": "red",
+   "aka": "Carignan (France), Mazuelo, Samsó",
+   "origin": "Spain",
+   "regions": "Priorat, Languedoc",
+   "skin": "thick",
+   "flavours": "black fruit, licorice, earth",
+   "about": "High-acid, tannic Mediterranean grape; old vines in Priorat and the Languedoc give concentrated, structured wines.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Medium-full",
+    "tannins": "Medium-high",
+    "acidity": "High",
+    "abv": "13.5–15%"
+   }
+  },
+  {
+   "id": "carmenere",
+   "name": "Carmenère",
+   "color": "red",
+   "origin": "France (Bordeaux)",
+   "regions": "Chile",
+   "skin": "medium",
+   "flavours": "red plum, bell pepper, black pepper",
+   "about": "Old Bordeaux grape, now Chile's signature red after being rediscovered there in the 1990s, mistaken for Merlot.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Medium-full",
+    "tannins": "Medium",
+    "acidity": "Medium",
+    "abv": "13.5–14.5%"
+   }
+  },
+  {
+   "id": "castelao",
+   "name": "Castelão"
+  },
+  {
+   "id": "chardonnay",
+   "name": "Chardonnay",
+   "color": "white",
+   "origin": "France (Burgundy)",
+   "regions": "Burgundy, Champagne, worldwide",
+   "skin": "medium",
+   "flavours": "melon, exotic fruit, green apple",
+   "about": "Of ancient origin and spread through France, especially Burgundy; one of the world's most popular grapes. Quality versions are rich in alcohol and extract with a long finish and are often aged in barrique. It is also a key grape in Champagne and other traditional-method sparkling wines.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Medium-full",
+    "tannins": "No",
+    "acidity": "Medium",
+    "abv": "12.5–14%"
+   },
+   "source": "https://vinha.co.uk/wiki-vinha/wine-varietal/chardonnay-2"
+  },
+  {
+   "id": "codega-do-larinho",
+   "name": "Códega do Larinho",
+   "color": "white",
+   "origin": "Portugal",
+   "regions": "Douro, Trás-os-Montes",
+   "skin": "medium",
+   "flavours": "tropical, floral",
+   "about": "Aromatic white grape from the Douro Superior and Trás-os-Montes, usually blended to add perfume and roundness.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Medium",
+    "tannins": "Low",
+    "acidity": "Low-medium",
+    "abv": "12–13.5%"
+   }
+  },
+  {
+   "id": "diagalves",
+   "name": "Diagalves",
+   "color": "white",
+   "origin": "Portugal",
+   "regions": "Alentejo",
+   "skin": "medium",
+   "flavours": "neutral, ripe fruit",
+   "about": "Traditional Alentejo white grape, high-yielding and fairly neutral. Found in old mixed vineyards and used in amphora (talha) wines.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Medium",
+    "tannins": "Low",
+    "acidity": "Low-medium",
+    "abv": "12–13.5%"
+   }
+  },
+  {
+   "id": "fernao-pires",
+   "name": "Fernão Pires",
+   "color": "white",
+   "aka": "Maria Gomes (Bairrada)",
+   "origin": "Portugal",
+   "regions": "Tejo, Lisboa, Bairrada",
+   "skin": "thin",
+   "flavours": "lime, orange blossom, rose petal, pear",
+   "about": "One of Portugal's most planted white grapes, called Maria Gomes in Bairrada. Very aromatic, early ripening and versatile: dry, sparkling, sweet and skin-contact wines.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Medium-light",
+    "tannins": "No",
+    "acidity": "Medium-low",
+    "abv": "12–13%"
+   }
+  },
+  {
+   "id": "garnacha",
+   "name": "Garnacha",
+   "color": "red",
+   "aka": "Grenache (France), Cannonau",
+   "origin": "Spain",
+   "regions": "Priorat, Rhône, Sardinia, Aragón",
+   "skin": "thin",
+   "flavours": "strawberry, raspberry, herbs, spice",
+   "about": "Widely planted Mediterranean grape; gives ripe, high-alcohol wines with red fruit and herbal spice, often blended with Cariñena (Priorat) or Syrah and Mourvèdre (Rhône).",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Medium-full",
+    "tannins": "Medium-low",
+    "acidity": "Medium-low",
+    "abv": "14–15.5%"
+   }
+  },
+  {
+   "id": "gouveio",
+   "name": "Gouveio",
+   "color": "white",
+   "aka": "Verdelho (old Douro name; not the Madeira Verdelho), Godello (Spain)",
+   "origin": "Portugal (Douro)",
+   "regions": "Douro, Alentejo, Dão",
+   "skin": "medium",
+   "flavours": "peach, aniseed, lemon, citrus",
+   "about": "Originally from the Douro, where it used to be called Verdelho (it is unrelated to Madeira's Verdelho), and now planted around Portugal, especially in the Alentejo. Medium, tight bunches of small yellow-green berries; early ripening and fairly productive, but prone to oidium and harvest rain. Gives fresh, lively, well-balanced wines with good acidity and plenty of body that age well in bottle.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Medium-full",
+    "tannins": "No",
+    "acidity": "Medium-high",
+    "abv": "12.5–13.5%"
+   },
+   "source": "https://vinha.co.uk/wiki-vinha/wine-varietal/gouveio-2"
+  },
+  {
+   "id": "jampal",
+   "name": "Jampal",
+   "color": "white",
+   "origin": "Portugal",
+   "regions": "Lisboa (Colares, Torres Vedras)",
+   "skin": "thin",
+   "flavours": "citrus, white flowers, stone fruit",
+   "about": "Rare white grape of the Lisboa region, now mostly in old vineyards. Aromatic, delicate wines; used in field blends and a few varietal bottlings.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Medium-light",
+    "tannins": "No",
+    "acidity": "Medium",
+    "abv": "11.5–13%"
+   }
+  },
+  {
+   "id": "malvarisco",
+   "name": "Malvarisco",
+   "color": "white",
+   "origin": "Portugal (Azores)",
+   "regions": "Açores",
+   "skin": "medium",
+   "flavours": "citrus, salinity",
+   "about": "Rare grape from old Azorean vineyards, found in field blends such as Azores Wine Company's Erupção Vulcânica.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Light",
+    "tannins": "Low",
+    "acidity": "High",
+    "abv": "12–13.5%"
+   }
+  },
+  {
+   "id": "malvasia-fina",
+   "name": "Malvasia Fina",
+   "color": "white",
+   "aka": "Boal, Assario",
+   "origin": "Portugal",
+   "regions": "Douro, Dão, Madeira",
+   "skin": "thin",
+   "flavours": "floral, beeswax, nutty",
+   "about": "Common white grape in the Douro uplands. Delicate, floral and slightly waxy, often blended with Viosinho, Gouveio and Rabigato. Known as Boal in Madeira.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Medium",
+    "tannins": "Low",
+    "acidity": "Medium",
+    "abv": "12–13.5%"
+   }
+  },
+  {
+   "id": "malvasia",
+   "name": "Malvasia"
+  },
+  {
+   "id": "maria-gomes",
+   "name": "Maria Gomes",
+   "color": "white",
+   "aka": "Fernão Pires",
+   "origin": "Portugal",
+   "regions": "Bairrada",
+   "skin": "thin",
+   "flavours": "floral, citrus, tropical",
+   "about": "Bairrada name for Fernão Pires. See that note for the full profile. In Bairrada it is blended with Bical for still and sparkling whites.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Light-medium",
+    "tannins": "Low",
+    "acidity": "Medium",
+    "abv": "12–13.5%"
+   }
+  },
+  {
+   "id": "merlot",
+   "name": "Merlot",
+   "color": "red",
+   "origin": "France (Bordeaux)",
+   "regions": "Bordeaux, worldwide",
+   "skin": "medium",
+   "flavours": "plum, black cherry, chocolate",
+   "about": "Bordeaux grape, softer and rounder than Cabernet Sauvignon; dominant on the Right Bank and widely used in blends.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Medium-full",
+    "tannins": "Medium",
+    "acidity": "Medium",
+    "abv": "13–14.5%"
+   }
+  },
+  {
+   "id": "meunier",
+   "name": "Meunier",
+   "color": "red",
+   "aka": "Pinot Meunier",
+   "origin": "France (Champagne)",
+   "regions": "Champagne, England, Germany",
+   "skin": "thin",
+   "flavours": "red apple, red berries, brioche",
+   "about": "Pinot family grape, one of the three main Champagne grapes; adds fruit and roundness and matures early. Rarely seen as a still wine.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Light",
+    "tannins": "Low",
+    "acidity": "High",
+    "abv": "11.5–12.5%"
+   }
+  },
+  {
+   "id": "moscatel-roxo",
+   "name": "Moscatel Roxo"
+  },
+  {
+   "id": "moscatel",
+   "name": "Moscatel",
+   "color": "white",
+   "aka": "Moscatel de Setúbal, Muscat of Alexandria, Moscatel Graúdo",
+   "origin": "Mediterranean",
+   "regions": "Setúbal, Douro",
+   "skin": "medium",
+   "flavours": "orange blossom, grape, apricot",
+   "about": "Highly aromatic grape. In Setúbal it makes the famous fortified Moscatel and also dry and skin-contact whites.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Medium",
+    "tannins": "Low",
+    "acidity": "Medium",
+    "abv": "12–13.5%"
+   }
+  },
+  {
+   "id": "moschofilero",
+   "name": "Moschofilero",
+   "color": "white",
+   "origin": "Greece",
+   "regions": "Mantinia (Peloponnese)",
+   "skin": "pink-grey",
+   "flavours": "rose, lychee, lemon",
+   "about": "Pink-skinned, highly aromatic Greek grape from the high plateau of Mantinia; crisp, floral wines.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Light",
+    "tannins": "No",
+    "acidity": "High",
+    "abv": "11–12.5%"
+   }
+  },
+  {
+   "id": "perrum",
+   "name": "Perrum"
+  },
+  {
+   "id": "petit-verdot",
+   "name": "Petit Verdot",
+   "color": "red",
+   "origin": "France (Bordeaux)",
+   "regions": "Bordeaux, Alentejo, Spain, Australia",
+   "skin": "thick",
+   "flavours": "blackberry, violet, sage",
+   "about": "Late-ripening Bordeaux blending grape that adds colour, tannin and floral notes; it ripens more reliably in warm places like the Alentejo.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Full",
+    "tannins": "High",
+    "acidity": "Medium-high",
+    "abv": "13.5–15%"
+   }
+  },
+  {
+   "id": "pinot-noir",
+   "name": "Pinot noir"
+  },
+  {
+   "id": "rabigato",
+   "name": "Rabigato",
+   "color": "white",
+   "aka": "Rabo de Gato",
+   "origin": "Portugal (Douro)",
+   "regions": "Douro Superior",
+   "skin": "thin",
+   "flavours": "acacia, orange blossom, citrus, mineral",
+   "about": "Planted throughout the Douro Superior and considered one of the Douro's best white grapes. Medium bunches of small yellow-green berries. Its main gift is bright, refreshing acidity, so it is mostly used to lift white blends and is rarely bottled alone. Aromas of acacia and orange blossom, with vegetal notes and a strong mineral character.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Medium",
+    "tannins": "No",
+    "acidity": "High",
+    "abv": "12–13%"
+   },
+   "source": "https://vinha.co.uk/wiki-vinha/wine-varietal/rabigato-en"
+  },
+  {
+   "id": "rabo-de-ovelha",
+   "name": "Rabo de Ovelha",
+   "color": "white",
+   "aka": "Rabigato (in Vinho Verde)",
+   "origin": "Portugal",
+   "regions": "Alentejo, Lisboa, Ribatejo",
+   "skin": "medium",
+   "flavours": "ripe fruit, floral",
+   "about": "Widely planted traditional white grape in southern Portugal, usually blended. Gives body and soft acidity.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Medium",
+    "tannins": "Low",
+    "acidity": "Medium",
+    "abv": "12–13.5%"
+   }
+  },
+  {
+   "id": "ramisco",
+   "name": "Ramisco"
+  },
+  {
+   "id": "riesling",
+   "name": "Riesling",
+   "color": "white",
+   "aka": "Rheinriesling, White Riesling",
+   "origin": "Germany (Rhine)",
+   "regions": "Mosel, Rheingau, Alsace, Austria (Wachau), Clare and Eden Valley, Finger Lakes",
+   "skin": "thin",
+   "flavours": "lime, green apple, peach, jasmine, petrol (with age)",
+   "about": "Aromatic white grape from Germany's Rhine valley, at its best in cool climates. Very high natural acidity lets it make every style from bone dry to lusciously sweet, and the best wines age for decades, developing honey and a typical petrol note. In Portugal it is rare; Herdade do Freixo grows it in the Alentejo.",
+   "profile": {
+    "sweetness": "Dry to sweet",
+    "body": "Light",
+    "tannins": "No",
+    "acidity": "High",
+    "abv": "8–13%"
+   }
+  },
+  {
+   "id": "roupeiro",
+   "name": "Roupeiro"
+  },
+  {
+   "id": "rufete",
+   "name": "Rufete",
+   "color": "red",
+   "aka": "Tinta Pinheira",
+   "origin": "Portugal",
+   "regions": "Douro, Dão, Beira Interior",
+   "skin": "medium",
+   "flavours": "red fruit, floral",
+   "about": "Found in blends from the Douro, Dão and northern and central Beira Interior near the Spanish border, mostly in old mixed vineyards. Rarely bottled alone. Prone to mildew and oidium, and as a late ripener it sometimes misses full ripeness before the late-October rains. Yields are good. When fully ripe it gives full-bodied, fruity, aromatic wines that age well in bottle.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Medium-full",
+    "tannins": "Medium",
+    "acidity": "Medium",
+    "abv": "12.5–13.5%"
+   },
+   "source": "https://vinha.co.uk/wiki-vinha/wine-varietal/rufete-2"
+  },
+  {
+   "id": "saborinho",
+   "name": "Saborinho",
+   "color": "red",
+   "aka": "Tinta Negra (genetic synonym)",
+   "origin": "Portugal (Azores)",
+   "regions": "Açores",
+   "skin": "medium",
+   "flavours": "red fruit, salinity",
+   "about": "Red grape from the Azores, genetically linked to Tinta Negra of Madeira. Light, fresh reds with island salinity.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Light",
+    "tannins": "Low-medium",
+    "acidity": "High",
+    "abv": "12–13.5%"
+   }
+  },
+  {
+   "id": "sauvignon-blanc",
+   "name": "Sauvignon Blanc",
+   "color": "white",
+   "skin": "thick/medium/thin",
+   "profile": {
+    "sweetness": " ",
+    "body": " ",
+    "tannins": " ",
+    "acidity": " ",
+    "abv": " "
+   }
+  },
+  {
+   "id": "sercial",
+   "name": "Sercial",
+   "color": "white",
+   "aka": "Esgana Cão",
+   "origin": "Portugal",
+   "regions": "Madeira, Porto Santo, Bucelas, Douro",
+   "skin": "thin",
+   "flavours": "lemon, green apple, almond",
+   "about": "Very high-acid white grape, best known for the driest style of Madeira. Called Esgana Cão on the mainland. Gives tense, citrus and saline unfortified wines.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Light",
+    "tannins": "Low",
+    "acidity": "Very high",
+    "abv": "12–13.5%"
+   }
+  },
+  {
+   "id": "sercialinho",
+   "name": "Sercialinho",
+   "color": "white",
+   "origin": "Portugal (Bairrada)",
+   "regions": "Bairrada",
+   "skin": "medium",
+   "flavours": "citrus, tropical fruit, herbs",
+   "about": "A rare Bairrada crossing bred in Portugal in the 20th century. Aromatic and fresh with good acidity; Sogrape's Série Ímpar is one of very few varietal examples.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Medium",
+    "tannins": "No",
+    "acidity": "High",
+    "abv": "12–13%"
+   }
+  },
+  {
+   "id": "sousao",
+   "name": "Sousão",
+   "color": "red",
+   "aka": "Sezão, Vinhão (Vinho Verde)",
+   "origin": "Portugal (Minho/Douro)",
+   "regions": "Douro, Vinho Verde",
+   "skin": "thick",
+   "flavours": "black cherry, blackberry, violet",
+   "about": "Teinturier-like grape with red flesh, used for deep colour and high acidity in port and Douro blends, and as Vinhão for red Vinho Verde.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Medium-full",
+    "tannins": "Medium",
+    "acidity": "High",
+    "abv": "12.5–14%"
+   }
+  },
+  {
+   "id": "syrah",
+   "name": "Syrah"
+  },
+  {
+   "id": "tempranillo",
+   "name": "Tempranillo",
+   "color": "red",
+   "aka": "Tinta Roriz, Aragonez (Portugal), Tinto Fino",
+   "origin": "Spain",
+   "regions": "Rioja, Ribera del Duero, Toro, Douro, Alentejo",
+   "skin": "thick",
+   "flavours": "cherry, dried fig, tobacco, leather",
+   "about": "Spain's leading red grape and the same as Tinta Roriz and Aragonez. Early ripening (temprano = early); moderate acidity, firm tannin and great affinity with oak.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Medium-full",
+    "tannins": "Medium-high",
+    "acidity": "Medium",
+    "abv": "13–14.5%"
+   }
+  },
+  {
+   "id": "terrantez-do-pico",
+   "name": "Terrantez do Pico",
+   "color": "white",
+   "origin": "Portugal (Azores)",
+   "regions": "Pico, Azores",
+   "skin": "thin",
+   "flavours": "citrus, herbs, saline",
+   "about": "Rare Azores grape, nearly extinct and revived on Pico. Gives aromatic, very fresh, mineral wines; used alone or with Arinto dos Açores and Verdelho.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Medium-light",
+    "tannins": "No",
+    "acidity": "High",
+    "abv": "11.5–12.5%"
+   }
+  },
+  {
+   "id": "tinta-amarela",
+   "name": "Tinta Amarela",
+   "color": "red",
+   "aka": "Trincadeira (Alentejo, Tejo)",
+   "origin": "Portugal",
+   "regions": "Douro, Dão",
+   "skin": "thin",
+   "flavours": "raspberry, herbs, pepper, spice, floral",
+   "about": "Douro name for Trincadeira, the same grape. See that note for details.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Medium-full",
+    "tannins": "Medium",
+    "acidity": "Medium-high",
+    "abv": "13–14.5%"
+   },
+   "source": "https://vinha.co.uk/wiki-vinha/wine-varietal/trincadeira-2"
+  },
+  {
+   "id": "tinta-barroca",
+   "name": "Tinta Barroca",
+   "color": "red",
+   "origin": "Portugal (Douro)",
+   "regions": "Douro; also South Africa",
+   "skin": "thin",
+   "flavours": "plum, cherry",
+   "about": "One of the most planted vines in the Douro and one of the five recommended port grapes; also grown in South Africa. Thin skins and high yields give dark, sugar-rich juice without much tannin. It copes badly with excessive heat and water stress and can quickly shrivel to raisins. Rarely bottled alone: it adds colour, plummy and cherry fruit and body to red Douro blends and port.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Full",
+    "tannins": "Medium-low",
+    "acidity": "Medium-low",
+    "abv": "13.5–14.5%"
+   },
+   "source": "https://vinha.co.uk/wiki-vinha/wine-varietal/tinta-barroca-2"
+  },
+  {
+   "id": "tinta-francisca",
+   "name": "Tinta Francisca",
+   "color": "red",
+   "origin": "Portugal (Douro)",
+   "regions": "Douro",
+   "skin": "medium",
+   "flavours": "red fruit, floral",
+   "about": "Old Douro grape found in mixed old vineyards and used for port and red blends; rarely seen alone.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Medium",
+    "tannins": "Medium",
+    "acidity": "Medium",
+    "abv": "13–14%"
+   }
+  },
+  {
+   "id": "tinta-miuda",
+   "name": "Tinta Miúda",
+   "color": "red",
+   "aka": "Graciano (Spain), Morrastel (France)",
+   "origin": "Spain (Rioja) / Portugal",
+   "regions": "Lisboa, Tejo, Alentejo; Rioja (as Graciano)",
+   "skin": "thick",
+   "flavours": "black cherry, violet, herbs, spice",
+   "about": "The Portuguese name for Graciano, a late-ripening red grape with deep colour, firm tannins and high acidity. Rarely bottled alone in Portugal; it is used in small amounts to add freshness, colour and an aromatic, herbal lift to blends, as in Gáudio Clássico.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Medium-full",
+    "tannins": "Medium-high",
+    "acidity": "High",
+    "abv": "13–14%"
+   }
+  },
+  {
+   "id": "tinta-roriz",
+   "name": "Tinta Roriz",
+   "color": "red",
+   "aka": "Aragonez (south Portugal), Tempranillo (Spain)",
+   "origin": "Spain",
+   "regions": "Douro, Dão",
+   "skin": "thick",
+   "flavours": "cherry, plum, tobacco, vanilla",
+   "about": "The same grape as Aragonez and Tempranillo; Tinta Roriz is its Douro and Dão name. A main grape in port and red Douro blends, giving fruit, structure and ageing ability.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Medium-full",
+    "tannins": "Medium-high",
+    "acidity": "Medium",
+    "abv": "13–14.5%"
+   }
+  },
+  {
+   "id": "tinto-cao",
+   "name": "Tinto Cão",
+   "color": "red",
+   "origin": "Portugal (Douro)",
+   "regions": "Douro, Dão",
+   "skin": "thick",
+   "flavours": "floral, red fruit, spice",
+   "about": "Grown in the Douro since the 18th century and one of the five recommended port grapes; a recent arrival in the Dão. Thick skins give rich colour and firm but ripe tannins and protect it from mildew and rot. Balanced tannin, acidity and sugar make dense, well-structured, floral wines that can be very long-lived. Late ripening and very low yields make it uneconomic, so plantings are small. Usually blended with Touriga Nacional and Aragonez.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Medium-full",
+    "tannins": "Medium-high",
+    "acidity": "Medium-high",
+    "abv": "13–14%"
+   },
+   "source": "https://vinha.co.uk/wiki-vinha/wine-varietal/tinto-cao-2"
+  },
+  {
+   "id": "touriga-franca",
+   "name": "Touriga Franca",
+   "color": "red",
+   "aka": "Touriga Francesa",
+   "origin": "Portugal",
+   "regions": "Douro, northern Portugal",
+   "skin": "thick",
+   "flavours": "blackberry, roses, rock rose, wildflowers",
+   "about": "The most planted grape in the Douro (about a fifth of the vineyard) and widely grown in northern Portugal. One of the five recommended port grapes and a structural pillar of red Douro blends, usually alongside Tinta Roriz and Touriga Nacional. Gives deep-coloured, dense yet elegant wines with lots of blackberry fruit and floral notes, and firm but velvety tannins that help blends age. Growers like it for its disease resistance and reliable crops.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Full",
+    "tannins": "Medium-high",
+    "acidity": "Medium",
+    "abv": "13.5–14.5%"
+   },
+   "source": "https://vinha.co.uk/wiki-vinha/wine-varietal/touriga-franca-2"
+  },
+  {
+   "id": "touriga-nacional",
+   "name": "Touriga Nacional"
+  },
+  {
+   "id": "trincadeira",
+   "name": "Trincadeira",
+   "color": "red",
+   "aka": "Tinta Amarela (Douro), Trincadeira Preta",
+   "origin": "Portugal",
+   "regions": "Alentejo, Tejo, Douro",
+   "skin": "thin",
+   "flavours": "raspberry, herbs, pepper, spice, floral",
+   "about": "Grown throughout Portugal and at its best in the Alentejo and Tejo; in the Douro it is called Tinta Amarela. Sensitive to rot and disease, so it prefers hot, dry sites. It is vigorous and needs constant trimming, and yields are high but irregular. When ripe it makes serious, well-coloured wines with raspberry fruit, herbs, pepper, spice and floral notes, good acidity and good ageing ability; under-ripe it tastes green.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Medium-full",
+    "tannins": "Medium",
+    "acidity": "Medium-high",
+    "abv": "13–14.5%"
+   },
+   "source": "https://vinha.co.uk/wiki-vinha/wine-varietal/trincadeira-2"
+  },
+  {
+   "id": "trousseau",
+   "name": "Trousseau"
+  },
+  {
+   "id": "verdelho",
+   "name": "Verdelho"
+  },
+  {
+   "id": "viosinho",
+   "name": "Viosinho",
+   "color": "white",
+   "origin": "Portugal",
+   "regions": "Douro, Trás-os-Montes",
+   "skin": "thin",
+   "flavours": "white flowers, citrus, stone fruit",
+   "about": "North-eastern Portuguese grape that survives mostly in old mixed white vineyards of the Douro. Growers long disliked it for its very low yields, but winemakers now prize it in white Douro blends and white port. Small, early-ripening bunches; it does best in hot, sunny sites where it suffers less from oidium and botrytis. Gives full yet fresh, fragrant and well-balanced wines.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Medium-full",
+    "tannins": "No",
+    "acidity": "Medium-high",
+    "abv": "12.5–14%"
+   },
+   "source": "https://vinha.co.uk/wiki-vinha/wine-varietal/viosinho-2"
+  },
+  {
+   "id": "vital",
+   "name": "Vital",
+   "color": "white",
+   "origin": "Portugal",
+   "regions": "Lisboa, Tejo",
+   "skin": "thin",
+   "flavours": "citrus, green apple, herbs",
+   "about": "Old Lisboa-region white, once used for volume and now valued from old vines on limestone soils for delicate, saline, low-alcohol wines.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Light",
+    "tannins": "No",
+    "acidity": "Medium-high",
+    "abv": "11–12.5%"
+   }
+  },
+  {
+   "id": "viura",
+   "name": "Viura",
+   "color": "white",
+   "aka": "Macabeo (Spain/Cava)",
+   "origin": "Spain",
+   "regions": "Rioja, Penedès (Cava)",
+   "skin": "medium",
+   "flavours": "lemon, green apple, almond",
+   "about": "Main white grape of Rioja and, as Macabeo, of Cava. Fresh and neutral when young; oaked, aged versions turn nutty and complex.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Medium",
+    "tannins": "No",
+    "acidity": "Medium",
+    "abv": "12–13.5%"
+   }
+  },
+  {
+   "id": "zweigelt",
+   "name": "Zweigelt",
+   "color": "red",
+   "aka": "Rotburger, Blauer Zweigelt",
+   "origin": "Austria",
+   "regions": "Austria, Japan (Hokkaido)",
+   "skin": "medium",
+   "flavours": "sour cherry, raspberry, pepper",
+   "about": "Austria's most planted red, a 1922 crossing of Blaufränkisch and St. Laurent. Juicy, lightly peppery reds; also grown in cool parts of Japan.",
+   "profile": {
+    "sweetness": "Dry",
+    "body": "Light-medium",
+    "tannins": "Low-medium",
+    "acidity": "Medium-high",
+    "abv": "12–13%"
+   }
+  }
+ ]
+}

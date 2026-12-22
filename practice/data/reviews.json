@@ -1,0 +1,14 @@
+[
+  {"day": "2026-01-01", "card": "baga", "right": true},
+  {"day": "2026-01-01", "card": "arinto", "right": true},
+  {"day": "2026-01-01", "card": "sousao", "right": false},
+  {"day": "2026-01-02", "card": "baga", "right": true},
+  {"day": "2026-01-02", "card": "arinto", "right": false},
+  {"day": "2026-01-02", "card": "sousao", "right": true},
+  {"day": "2026-01-03", "card": "arinto", "right": true},
+  {"day": "2026-01-03", "card": "sousao", "right": true},
+  {"day": "2026-01-05", "card": "baga", "right": true},
+  {"day": "2026-01-12", "card": "baga", "right": true},
+  {"day": "2026-01-26", "card": "baga", "right": true},
+  {"day": "2026-02-25", "card": "baga", "right": true}
+]
