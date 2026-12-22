@@ -7,3 +7,4 @@ practice/**/obj
 practice/**/target
 __pycache__
 tools/*.local.json
+.idea/
