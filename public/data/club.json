@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-24",
  "events": [
   {
    "id": "2025-01-16",
@@ -588,7 +588,7 @@
    "id": "2026-11-28",
    "date": "2026-11-28",
    "host": "LR",
-   "theme": "Prova de brancos",
+   "theme": "Prova de ‘brancos’",
    "home": "LR",
    "location": "",
    "attendees": [
@@ -606,6 +606,38 @@
    "photos": [
     "img/2026-11-28-1.jpg"
    ]
+  },
+  {
+   "id": "2026-12-23",
+   "date": "2026-12-23",
+   "host": "FL",
+   "theme": "Christmas Edition, troca de presentes",
+   "home": "FL",
+   "location": "",
+   "attendees": [
+    "FL",
+    "JSh",
+    "LSM",
+    "LR",
+    "JPR",
+    "JR",
+    "AJ",
+    "JSi",
+    "BCT",
+    "AQ",
+    "RP"
+   ],
+   "wines": [
+    "quanta-terra-eclat-super-reserva-bruto-2020",
+    "van-zellers-vz-branco-2024",
+    "van-zellers-cv-curriculum-vitae-branco-2019",
+    "quinta-do-monte-xisto-2020",
+    "van-zellers-cv-curriculum-vitae-tinto-2022",
+    "niepoort-charme-2024",
+    "justinos-madeira-50-anos-sercial",
+    "barao-de-vilar-porto-tawny-40-anos"
+   ],
+   "photos": []
   }
  ],
  "wines": [
@@ -645,7 +677,7 @@
    "vivino": {
     "url": "https://www.vivino.com/en/aalto-aalto/w/23337",
     "rating": 4.3,
-    "count": 3030,
+    "count": 3037,
     "scope": "vintage"
    }
   },
@@ -749,7 +781,7 @@
    "vivino": {
     "url": "https://www.vivino.com/en/apothic-inferno-aged-in-whiskey-barrels-limited-release/w/4828257",
     "rating": 4.0,
-    "count": 881,
+    "count": 887,
     "scope": "vintage"
    }
   },
@@ -836,6 +868,31 @@
    }
   },
   {
+   "id": "barao-de-vilar-porto-tawny-40-anos",
+   "name": "Barão de Vilar Porto Tawny 40 Anos",
+   "producer": "Barão de Vilar",
+   "year": null,
+   "type": "fortified",
+   "region": "Douro (Porto)",
+   "regionBase": "Douro",
+   "country": "Portugal",
+   "style": "dessert",
+   "varieties": [
+    "Touriga Nacional",
+    "Touriga Franca",
+    "Tinta Roriz",
+    "Tinta Barroca",
+    "Tinto Cão"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
    "id": "barefoot-pinot-noir",
    "name": "Barefoot Pinot Noir",
    "producer": "Barefoot",
@@ -896,7 +953,7 @@
    "vivino": {
     "url": "https://www.vivino.com/en/bollinger-special-cuvee-brut-ay-champagne/w/18929",
     "rating": 4.3,
-    "count": 76541,
+    "count": 76597,
     "scope": "all"
    }
   },
@@ -962,7 +1019,7 @@
    "vivino": {
     "url": "https://www.vivino.com/en/carmim-primitivo/w/6725868",
     "rating": 4.1,
-    "count": 761,
+    "count": 765,
     "scope": "all"
    }
   },
@@ -1093,7 +1150,7 @@
    "vivino": {
     "url": "https://www.vivino.com/en/cortes-de-cima-tinto/w/1176611",
     "rating": 4.1,
-    "count": 203,
+    "count": 204,
     "scope": "vintage"
    }
   },
@@ -1161,7 +1218,7 @@
    "vivino": {
     "url": "https://www.vivino.com/en/dona-maria-julio-bastos-grande-reserva/w/2774081",
     "rating": 4.3,
-    "count": 297,
+    "count": 301,
     "scope": "vintage"
    }
   },
@@ -1205,7 +1262,7 @@
    "vivino": {
     "url": "https://www.vivino.com/en/esporao-esporao-reserva-branco/w/1138731",
     "rating": 4.1,
-    "count": 1784,
+    "count": 1801,
     "scope": "vintage"
    }
   },
@@ -1245,8 +1302,8 @@
    "clubRating": null,
    "vivino": {
     "url": "https://www.vivino.com/en/fitapreta-fita-da-fitapreta-tinto/w/9964124",
-    "rating": 4.1,
-    "count": 30,
+    "rating": 4.0,
+    "count": 32,
     "scope": "vintage"
    }
   },
@@ -1290,7 +1347,7 @@
    "vivino": {
     "url": "https://www.vivino.com/en/francis-ford-coppola-winery-diamond-collection-claret/w/1307035",
     "rating": 4.1,
-    "count": 432,
+    "count": 442,
     "scope": "vintage"
    }
   },
@@ -1399,7 +1456,7 @@
    "vivino": {
     "url": "https://www.vivino.com/en/gusbourne-brut-reserve/w/2121565",
     "rating": 4.1,
-    "count": 148,
+    "count": 149,
     "scope": "vintage"
    }
   },
@@ -1463,7 +1520,7 @@
    "vivino": {
     "url": "https://www.vivino.com/en/herdade-do-freixo-alvarinho/w/6631539",
     "rating": 4.0,
-    "count": 458,
+    "count": 459,
     "scope": "all"
    }
   },
@@ -1484,7 +1541,7 @@
    "vivino": {
     "url": "https://www.vivino.com/en/herdade-do-freixo-chardonnay/w/5554464",
     "rating": 4.0,
-    "count": 1029,
+    "count": 1031,
     "scope": "all"
    }
   },
@@ -1505,7 +1562,7 @@
    "vivino": {
     "url": "https://www.vivino.com/en/herdade-do-freixo-special-edition-riesling/w/10715730",
     "rating": 4.0,
-    "count": 162,
+    "count": 163,
     "scope": "all"
    }
   },
@@ -1614,8 +1671,29 @@
    "vivino": {
     "url": "https://www.vivino.com/en/juggernaut-hillside-cabernet-sauvignon/w/6222395",
     "rating": 4.2,
-    "count": 54573,
+    "count": 54773,
     "scope": "all"
+   }
+  },
+  {
+   "id": "justinos-madeira-50-anos-sercial",
+   "name": "Justinos Madeira 50 Anos Sercial",
+   "producer": "Justino's Madeira",
+   "year": null,
+   "type": "fortified",
+   "region": "Madeira",
+   "regionBase": "Madeira",
+   "country": "Portugal",
+   "style": "dessert",
+   "varieties": [
+    "Sercial"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
    }
   },
   {
@@ -1716,7 +1794,7 @@
    "vivino": {
     "url": "https://www.vivino.com/en/pt-manz-platonico-arinto/w/11521813",
     "rating": 4.0,
-    "count": 134,
+    "count": 136,
     "scope": "all"
    }
   },
@@ -1740,8 +1818,8 @@
    "vivino": {
     "url": "https://www.vivino.com/en/pt-manz-platonico-edicao-solidaria-estremadura/w/11468361?ref=nav-search",
     "rating": null,
-    "count": null,
-    "scope": null
+    "count": 11,
+    "scope": "all"
    }
   },
   {
@@ -1761,7 +1839,7 @@
    "vivino": {
     "url": "https://www.vivino.com/en/marques-de-marialva-baga-bairrada-reserva-tinto/w/1522830",
     "rating": 4.0,
-    "count": 804,
+    "count": 806,
     "scope": "vintage"
    }
   },
@@ -1810,7 +1888,7 @@
    "vivino": {
     "url": "https://www.vivino.com/en/azores-wine-company-erupcao-vulcanica-tinto/w/11908357",
     "rating": 4.0,
-    "count": 406,
+    "count": 409,
     "scope": "all"
    }
   },
@@ -2062,7 +2140,7 @@
    "vivino": {
     "url": "https://www.vivino.com/en/quinta-nova-de-nossa-senhora-do-carmo-mirabilis-branco-douro-white-wine/w/1488932",
     "rating": 4.4,
-    "count": 43,
+    "count": 44,
     "scope": "vintage"
    }
   },
@@ -2110,8 +2188,30 @@
    "vivino": {
     "url": "https://www.vivino.com/en/quinta-dos-murcas-reserva-douro/w/1198198",
     "rating": 4.1,
-    "count": 244,
+    "count": 251,
     "scope": "vintage"
+   }
+  },
+  {
+   "id": "niepoort-charme-2024",
+   "name": "Niepoort Charme 2024",
+   "producer": "Niepoort",
+   "year": 2024,
+   "type": "red",
+   "region": "Douro",
+   "regionBase": "Douro",
+   "country": "Portugal",
+   "style": "medium-red",
+   "varieties": [
+    "Tinta Roriz",
+    "Touriga Franca"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
    }
   },
   {
@@ -2243,7 +2343,7 @@
    "vivino": {
     "url": "https://www.vivino.com/en/cartuxa-pera-manca-branco/w/1870315",
     "rating": 4.5,
-    "count": 342,
+    "count": 512,
     "scope": "vintage"
    }
   },
@@ -2314,6 +2414,27 @@
     "rating": 4.3,
     "count": 183,
     "scope": "vintage"
+   }
+  },
+  {
+   "id": "quanta-terra-eclat-super-reserva-bruto-2020",
+   "name": "Quanta Terra Éclat Super Reserva Bruto 2020",
+   "producer": "Quanta Terra",
+   "year": 2020,
+   "type": "sparkling",
+   "region": "Douro",
+   "regionBase": "Douro",
+   "country": "Portugal",
+   "style": "sparkling",
+   "varieties": [
+    "Pinot noir"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
    }
   },
   {
@@ -2396,7 +2517,7 @@
    "vivino": {
     "url": "https://www.vivino.com/en/bageiras-avo-fausto-tinto/w/2563888",
     "rating": 4.0,
-    "count": 1202,
+    "count": 1204,
     "scope": "all"
    }
   },
@@ -2560,7 +2681,7 @@
    "vivino": {
     "url": "https://www.vivino.com/en/les-a-les-quinta-das-mares-branco/w/11108044",
     "rating": 4.2,
-    "count": 292,
+    "count": 295,
     "scope": "all"
    }
   },
@@ -2583,6 +2704,29 @@
     "rating": 4.3,
     "count": 77,
     "scope": "vintage"
+   }
+  },
+  {
+   "id": "quinta-do-monte-xisto-2020",
+   "name": "Quinta do Monte Xisto 2020",
+   "producer": "Quinta do Monte Xisto (João Nicolau de Almeida)",
+   "year": 2020,
+   "type": "red",
+   "region": "Douro (Vila Nova de Foz Côa)",
+   "regionBase": "Douro",
+   "country": "Portugal",
+   "style": "full-red",
+   "varieties": [
+    "Touriga Nacional",
+    "Touriga Franca",
+    "Sousão"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/en/nicolau-de-almeida-quinta-do-monte-xisto-tinto/w/1846109",
+    "rating": null,
+    "count": null,
+    "scope": null
    }
   },
   {
@@ -2820,7 +2964,7 @@
    "vivino": {
     "url": "https://www.vivino.com/en/termos-reserva-vinha-das-colmeias-tinto/w/6762706",
     "rating": 4.1,
-    "count": 245,
+    "count": 246,
     "scope": "vintage"
    }
   },
@@ -2972,7 +3116,7 @@
    "vivino": {
     "url": "https://www.vivino.com/en/esporao-torre-tinto/w/1386245?year=2017&price_id=40649523",
     "rating": 4.5,
-    "count": 280,
+    "count": 281,
     "scope": "vintage"
    }
   },
@@ -3041,6 +3185,69 @@
    }
   },
   {
+   "id": "van-zellers-cv-curriculum-vitae-branco-2019",
+   "name": "Van Zellers CV Curriculum Vitae Branco 2019",
+   "producer": "Van Zellers & Co",
+   "year": 2019,
+   "type": "white",
+   "region": "Douro",
+   "regionBase": "Douro",
+   "country": "Portugal",
+   "style": "rich-white",
+   "varieties": [],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
+   "id": "van-zellers-cv-curriculum-vitae-tinto-2022",
+   "name": "Van Zellers CV Curriculum Vitae Tinto 2022",
+   "producer": "Van Zellers & Co",
+   "year": 2022,
+   "type": "red",
+   "region": "Douro",
+   "regionBase": "Douro",
+   "country": "Portugal",
+   "style": "full-red",
+   "varieties": [],
+   "clubRating": null,
+   "vivino": {
+    "url": "https://www.vivino.com/wines/174150328",
+    "rating": 4.5,
+    "count": 36,
+    "scope": "vintage"
+   }
+  },
+  {
+   "id": "van-zellers-vz-branco-2024",
+   "name": "Van Zellers VZ Branco 2024",
+   "producer": "Van Zellers & Co",
+   "year": 2024,
+   "type": "white",
+   "region": "Douro",
+   "regionBase": "Douro",
+   "country": "Portugal",
+   "style": "rich-white",
+   "varieties": [
+    "Arinto",
+    "Códega do Larinho",
+    "Gouveio",
+    "Rabigato",
+    "Viosinho"
+   ],
+   "clubRating": null,
+   "vivino": {
+    "url": null,
+    "rating": null,
+    "count": null,
+    "scope": null
+   }
+  },
+  {
    "id": "van-zellers-vz-tinto-2023",
    "name": "Van Zellers VZ Tinto 2023",
    "producer": "Van Zellers & Co",
@@ -3063,7 +3270,7 @@
    "vivino": {
     "url": "https://www.vivino.com/wines/175026069",
     "rating": 4.3,
-    "count": 126,
+    "count": 129,
     "scope": "vintage"
    }
   },
@@ -3151,7 +3358,7 @@
    "vivino": {
     "url": "https://www.vivino.com/en/vik-winery-milla-cala/w/4669239",
     "rating": 4.2,
-    "count": 4190,
+    "count": 4200,
     "scope": "vintage"
    }
   },
