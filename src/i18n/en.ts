@@ -194,7 +194,7 @@ export const en = {
     "Vinhos de verão": "Summer wines",
     "Special Edition, A verdadeira Rentrée": "Special Edition, the real Rentrée",
     "Vinhos portugueses": "Portuguese wines",
-    "Prova de brancos": "White wine tasting",
+    "Prova de ‘brancos’": "‘White’ wine tasting",
     "Christmas Edition, troca de presentes": "Christmas Edition, gift exchange",
   } as Record<string, string>,
 };
